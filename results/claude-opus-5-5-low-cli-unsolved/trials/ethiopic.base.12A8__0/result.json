@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u12b8",
+ "correct": 0,
+ "p_accept": 0.0001291277133551287,
+ "top5": [
+  [
+   "\u12b8",
+   0.9874
+  ],
+  [
+   "\u1238",
+   0.0067
+  ],
+  [
+   "\u1268",
+   0.0008
+  ],
+  [
+   "\u12e0",
+   0.0005
+  ],
+  [
+   "\u1340",
+   0.0004
+  ]
+ ],
+ "pos": [
+  0.996,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 11,
+ "path_len_px": 608.3,
+ "extent_px": 234.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "ethiopic-v0.4.1",
+ "task_id": "ethiopic.base.12A8",
+ "alphabet": "ethiopic",
+ "variant": "base",
+ "char": "\u12a8",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.34,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 7.2
+ }
+}

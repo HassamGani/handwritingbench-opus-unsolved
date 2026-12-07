@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua4f6",
+ "correct": 1,
+ "p_accept": 0.9998959714978294,
+ "top5": [
+  [
+   "\ua4f6",
+   0.9999
+  ],
+  [
+   "\ua4dc",
+   0.0001
+  ],
+  [
+   "\ua4db",
+   0.0
+  ],
+  [
+   "\ua4f5",
+   0.0
+  ],
+  [
+   "\ua4f3",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.012,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 7,
+ "path_len_px": 394.1,
+ "extent_px": 236.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lisu-v0.4.1",
+ "task_id": "lisu.print.A4F6",
+ "alphabet": "lisu",
+ "variant": "print",
+ "char": "\ua4f6",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.17,
+ "n_actions": 11,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 3.1
+ }
+}

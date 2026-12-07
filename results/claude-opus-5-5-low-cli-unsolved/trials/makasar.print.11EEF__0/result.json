@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udee9",
+ "correct": 0,
+ "p_accept": 0.2031453406769362,
+ "top5": [
+  [
+   "\ud807\udee9",
+   0.6655
+  ],
+  [
+   "\ud807\udeef",
+   0.2031
+  ],
+  [
+   "\ud807\udeeb",
+   0.0392
+  ],
+  [
+   "\ud807\udee6",
+   0.036
+  ],
+  [
+   "\ud807\udeea",
+   0.0193
+  ]
+ ],
+ "pos": [
+  0.904,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 853.4,
+ "extent_px": 360.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "makasar-v0.4.1",
+ "task_id": "makasar.print.11EEF",
+ "alphabet": "makasar",
+ "variant": "print",
+ "char": "\ud807\udeef",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.67,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

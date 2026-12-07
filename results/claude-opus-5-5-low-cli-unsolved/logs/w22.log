@@ -1,0 +1,48 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ok greek.print.03BB         trial 0  pred=λ  p=0.99
+ok tifinagh.print.2D39      trial 0  pred=ⴹ  p=1.00
+-- tifinagh.print.2D3B      trial 0  pred=ⵊ  p=0.12
+ok tifinagh.print.2D3C      trial 0  pred=ⴼ  p=0.68
+ok tifinagh.print.2D3D      trial 0  pred=ⴽ  p=0.90
+ok tifinagh.print.2D40      trial 0  pred=ⵀ  p=1.00
+ok tifinagh.print.2D44      trial 0  pred=ⵄ  p=0.99
+ok tifinagh.print.2D49      trial 0  pred=ⵉ  p=0.86
+ok tifinagh.print.2D4A      trial 0  pred=ⵊ  p=1.00
+ok tifinagh.print.2D4D      trial 0  pred=ⵍ  p=1.00
+ok tifinagh.print.2D4E      trial 0  pred=ⵎ  p=1.00
+ok tifinagh.print.2D5A      trial 0  pred=ⵚ  p=1.00
+ok tifinagh.print.2D5F      trial 0  pred=ⵟ  p=1.00
+-- tifinagh.print.2D62      trial 0  pred=ⵊ  p=0.00
+-- tifinagh.print.2D63      trial 0  pred=ⵄ  p=0.09
+-- new-tai-lue.print.1980   trial 0  pred=ᦕ  p=0.00
+-- new-tai-lue.print.1981   trial 0  pred=ᦠ  p=0.00
+-- new-tai-lue.print.1982   trial 0  pred=ᦎ  p=0.00
+-- new-tai-lue.print.1983   trial 0  pred=ᦠ  p=0.00
+-- new-tai-lue.print.1984   trial 0  pred=ᦒ  p=0.00
+-- new-tai-lue.print.1986   trial 0  pred=ᦈ  p=0.01
+-- new-tai-lue.print.1989   trial 0  pred=ᦘ  p=0.38
+-- new-tai-lue.print.198B   trial 0  pred=ᦞ  p=0.00
+-- new-tai-lue.print.198C   trial 0  pred=ᦞ  p=0.00
+-- new-tai-lue.print.198D   trial 0  pred=ᦕ  p=0.00
+-- new-tai-lue.print.1990   trial 0  pred=ᦖ  p=0.02
+-- new-tai-lue.print.1991   trial 0  pred=ᦞ  p=0.00
+ok new-tai-lue.print.1992   trial 0  pred=ᦒ  p=1.00
+-- new-tai-lue.print.1993   trial 0  pred=ᦞ  p=0.00
+-- new-tai-lue.print.1994   trial 0  pred=ᦕ  p=0.00
+-- new-tai-lue.print.1996   trial 0  pred=ᦒ  p=0.00
+-- new-tai-lue.print.1997   trial 0  pred=ᦕ  p=0.17
+-- new-tai-lue.print.1998   trial 0  pred=ᦕ  p=0.00
+-- new-tai-lue.print.1999   trial 0  pred=ᦈ  p=0.00
+-- new-tai-lue.print.199A   trial 0  pred=ᦂ  p=0.00
+-- new-tai-lue.print.199B   trial 0  pred=ᦖ  p=0.01
+-- new-tai-lue.print.199C   trial 0  pred=ᦎ  p=0.00
+-- new-tai-lue.print.199D   trial 0  pred=ᦕ  p=0.00
+-- new-tai-lue.print.199F   trial 0  pred=ᦎ  p=0.00
+ok new-tai-lue.print.19A0   trial 0  pred=ᦠ  p=0.49
+-- new-tai-lue.print.19A3   trial 0  pred=ᦈ  p=0.00
+-- new-tai-lue.print.19A4   trial 0  pred=ᦒ  p=0.00
+-- new-tai-lue.print.19A5   trial 0  pred=ᦞ  p=0.00
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+
+accuracy 0.326 ± 0.072  p_accept 0.319  invalid 0.00  -> runs/claude-opus-5-5-low-cli-unsolved/w22
+continuity 0.934  stroke ratio 0.934  retraced 0.000  (14 correct letters, not graded)

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\udd3c",
+ "correct": 0,
+ "p_accept": 1.1577013536177261e-08,
+ "top5": [
+  [
+   "\ud801\udd3c",
+   0.9751
+  ],
+  [
+   "\ud801\udd62",
+   0.0244
+  ],
+  [
+   "\ud801\udd49",
+   0.0002
+  ],
+  [
+   "\ud801\udd55",
+   0.0001
+  ],
+  [
+   "\ud801\udd42",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.512
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 751.8,
+ "extent_px": 350.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "caucasian-albanian-v0.4.1",
+ "task_id": "caucasian-albanian.print.10551",
+ "alphabet": "caucasian-albanian",
+ "variant": "print",
+ "char": "\ud801\udd51",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.53,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2102
+  },
+  "cost_usd": null,
+  "wall_s": 5.4
+ }
+}

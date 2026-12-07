@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u07ea",
+ "correct": 0,
+ "p_accept": 0.01149348381766512,
+ "top5": [
+  [
+   "\u07ea",
+   0.4647
+  ],
+  [
+   "\u07ce",
+   0.157
+  ],
+  [
+   "\u07e8",
+   0.1231
+  ],
+  [
+   "\u07d8",
+   0.0707
+  ],
+  [
+   "\u07cd",
+   0.0593
+  ]
+ ],
+ "pos": [
+  0.613,
+  -0.263
+ ],
+ "n_strokes": 2,
+ "n_points": 8,
+ "path_len_px": 341.0,
+ "extent_px": 200.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "nko-v0.4.1",
+ "task_id": "nko.print.07E9",
+ "alphabet": "nko",
+ "variant": "print",
+ "char": "\u07e9",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.82,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 6.7
+ }
+}

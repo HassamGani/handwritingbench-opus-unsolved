@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81a\udedd",
+ "correct": 0,
+ "p_accept": 0.0001477330953516199,
+ "top5": [
+  [
+   "\ud81a\udedd",
+   0.9925
+  ],
+  [
+   "\ud81a\udee9",
+   0.0019
+  ],
+  [
+   "\ud81a\udeeb",
+   0.0008
+  ],
+  [
+   "\ud81a\uded7",
+   0.0006
+  ],
+  [
+   "\ud81a\uded4",
+   0.0005
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 682.9,
+ "extent_px": 232.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "bassa-vah-v0.4.1",
+ "task_id": "bassa-vah.print.16AED",
+ "alphabet": "bassa-vah",
+ "variant": "print",
+ "char": "\ud81a\udeed",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.36,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

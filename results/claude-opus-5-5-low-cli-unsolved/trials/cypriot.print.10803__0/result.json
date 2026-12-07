@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udc00",
+ "correct": 0,
+ "p_accept": 5.7876216854601855e-11,
+ "top5": [
+  [
+   "\ud802\udc00",
+   1.0
+  ],
+  [
+   "\ud802\udc01",
+   0.0
+  ],
+  [
+   "\ud802\udc0e",
+   0.0
+  ],
+  [
+   "\ud802\udc15",
+   0.0
+  ],
+  [
+   "\ud802\udc02",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 6,
+ "path_len_px": 696.1,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "cypriot-v0.4.1",
+ "task_id": "cypriot.print.10803",
+ "alphabet": "cypriot",
+ "variant": "print",
+ "char": "\ud802\udc03",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.78,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2089
+  },
+  "cost_usd": null,
+  "wall_s": 5.7
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u071a",
+ "correct": 0,
+ "p_accept": 0.00017670367378741503,
+ "top5": [
+  [
+   "\u071a",
+   0.9801
+  ],
+  [
+   "\u0720",
+   0.0053
+  ],
+  [
+   "\u0729",
+   0.0047
+  ],
+  [
+   "\u0713",
+   0.0029
+  ],
+  [
+   "\u0725",
+   0.0017
+  ]
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 695.8,
+ "extent_px": 225.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": null,
+ "retrace_frac": 0.0,
+ "scorer": "syriac-v0.4.1",
+ "task_id": "syriac.estrangela.072B",
+ "alphabet": "syriac",
+ "variant": "estrangela",
+ "char": "\u072b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.01,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2102
+  },
+  "cost_usd": null,
+  "wall_s": 4.9
+ }
+}

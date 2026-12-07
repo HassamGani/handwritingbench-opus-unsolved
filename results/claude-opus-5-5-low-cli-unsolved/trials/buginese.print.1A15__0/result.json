@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1a13",
+ "correct": 0,
+ "p_accept": 0.0015980603359911714,
+ "top5": [
+  [
+   "\u1a13",
+   0.6824
+  ],
+  [
+   "\u1a08",
+   0.1844
+  ],
+  [
+   "\u1a03",
+   0.0697
+  ],
+  [
+   "\u1a12",
+   0.0334
+  ],
+  [
+   "\u1a0f",
+   0.0058
+  ]
+ ],
+ "pos": [
+  1.005,
+  -0.024
+ ],
+ "n_strokes": 1,
+ "n_points": 14,
+ "path_len_px": 552.2,
+ "extent_px": 275.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "buginese-v0.4.1",
+ "task_id": "buginese.print.1A15",
+ "alphabet": "buginese",
+ "variant": "print",
+ "char": "\u1a15",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.7,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

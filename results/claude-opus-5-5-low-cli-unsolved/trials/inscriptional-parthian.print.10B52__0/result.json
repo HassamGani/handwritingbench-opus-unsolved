@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udf42",
+ "correct": 0,
+ "p_accept": 7.183759228855587e-09,
+ "top5": [
+  [
+   "\ud802\udf42",
+   0.6475
+  ],
+  [
+   "\ud802\udf46",
+   0.3177
+  ],
+  [
+   "\ud802\udf51",
+   0.0109
+  ],
+  [
+   "\ud802\udf4c",
+   0.0107
+  ],
+  [
+   "\ud802\udf43",
+   0.0084
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.304
+ ],
+ "n_strokes": 1,
+ "n_points": 12,
+ "path_len_px": 713.1,
+ "extent_px": 300.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "inscriptional-parthian-v0.4.1",
+ "task_id": "inscriptional-parthian.print.10B52",
+ "alphabet": "inscriptional-parthian",
+ "variant": "print",
+ "char": "\ud802\udf52",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.46,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 5.4
+ }
+}

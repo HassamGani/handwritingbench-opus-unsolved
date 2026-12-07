@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udc50",
+ "correct": 0,
+ "p_accept": 0.005911373506764921,
+ "top5": [
+  [
+   "\ud802\udc50",
+   0.6612
+  ],
+  [
+   "\ud802\udc45",
+   0.0949
+  ],
+  [
+   "\ud802\udc44",
+   0.0459
+  ],
+  [
+   "\ud802\udc52",
+   0.036
+  ],
+  [
+   "\ud802\udc42",
+   0.0332
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 7,
+ "path_len_px": 336.3,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "imperial-aramaic-v0.4.1",
+ "task_id": "imperial-aramaic.print.10853",
+ "alphabet": "imperial-aramaic",
+ "variant": "print",
+ "char": "\ud802\udc53",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.22,
+ "n_actions": 11,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 5.2
+ }
+}

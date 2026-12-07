@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\ude8e",
+ "correct": 0,
+ "p_accept": 0.03178992217526593,
+ "top5": [
+  [
+   "\ud805\ude8e",
+   0.718
+  ],
+  [
+   "\ud805\udea1",
+   0.171
+  ],
+  [
+   "\ud805\udea5",
+   0.0357
+  ],
+  [
+   "\ud805\ude87",
+   0.0318
+  ],
+  [
+   "\ud805\ude99",
+   0.0134
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 15,
+ "path_len_px": 709.1,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "takri-v0.4.1",
+ "task_id": "takri.print.11687",
+ "alphabet": "takri",
+ "variant": "print",
+ "char": "\ud805\ude87",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.37,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2088
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

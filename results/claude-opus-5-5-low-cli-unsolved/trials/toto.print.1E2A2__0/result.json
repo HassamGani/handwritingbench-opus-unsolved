@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud838\udea2",
+ "correct": 1,
+ "p_accept": 0.5305722522963746,
+ "top5": [
+  [
+   "\ud838\udea2",
+   0.5306
+  ],
+  [
+   "\ud838\ude95",
+   0.2391
+  ],
+  [
+   "\ud838\udea1",
+   0.2111
+  ],
+  [
+   "\ud838\ude9d",
+   0.0051
+  ],
+  [
+   "\ud838\ude91",
+   0.0031
+  ]
+ ],
+ "pos": [
+  0.952,
+  -0.423
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 666.2,
+ "extent_px": 320.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "toto-v0.4.1",
+ "task_id": "toto.print.1E2A2",
+ "alphabet": "toto",
+ "variant": "print",
+ "char": "\ud838\udea2",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.14,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 2,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2091
+  },
+  "cost_usd": null,
+  "wall_s": 4.0
+ }
+}

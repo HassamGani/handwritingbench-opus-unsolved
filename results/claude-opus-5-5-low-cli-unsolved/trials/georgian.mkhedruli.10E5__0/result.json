@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u10d5",
+ "correct": 0,
+ "p_accept": 0.00043703819349684447,
+ "top5": [
+  [
+   "\u10d5",
+   0.6095
+  ],
+  [
+   "\u10d2",
+   0.2401
+  ],
+  [
+   "\u10e6",
+   0.0253
+  ],
+  [
+   "\u10df",
+   0.0206
+  ],
+  [
+   "\u10d4",
+   0.0195
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.492
+ ],
+ "n_strokes": 1,
+ "n_points": 17,
+ "path_len_px": 663.3,
+ "extent_px": 350.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "georgian-v0.4.1",
+ "task_id": "georgian.mkhedruli.10E5",
+ "alphabet": "georgian",
+ "variant": "mkhedruli",
+ "char": "\u10e5",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 9.19,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 9.1
+ }
+}

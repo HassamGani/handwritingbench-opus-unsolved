@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\udfa9",
+ "correct": 0,
+ "p_accept": 3.883670956286106e-10,
+ "top5": [
+  [
+   "\ud800\udfa9",
+   0.7531
+  ],
+  [
+   "\ud800\udfb9",
+   0.1316
+  ],
+  [
+   "\ud800\udfbd",
+   0.1124
+  ],
+  [
+   "\ud800\udfa8",
+   0.0011
+  ],
+  [
+   "\ud800\udfb6",
+   0.0006
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 4,
+ "n_points": 9,
+ "path_len_px": 665.0,
+ "extent_px": 440.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 7,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "old-persian-v0.4.1",
+ "task_id": "old-persian.print.103B7",
+ "alphabet": "old-persian",
+ "variant": "print",
+ "char": "\ud800\udfb7",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.17,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 6.1
+ }
+}

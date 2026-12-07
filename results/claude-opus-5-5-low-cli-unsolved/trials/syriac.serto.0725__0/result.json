@@ -1,0 +1,61 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u072c",
+ "correct": 0,
+ "p_accept": 0.02010226435959339,
+ "top5": [
+  [
+   "\u072c",
+   0.9481
+  ],
+  [
+   "\u0725",
+   0.0201
+  ],
+  [
+   "\u0720",
+   0.0092
+  ],
+  [
+   "\u071d",
+   0.0058
+  ],
+  [
+   "\u0710",
+   0.0034
+  ]
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 379.0,
+ "extent_px": 200.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": null,
+ "retrace_frac": 0.0,
+ "scorer": "syriac-v0.4.1",
+ "task_id": "syriac.serto.0725",
+ "alphabet": "syriac",
+ "variant": "serto",
+ "char": "\u0725",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.03,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2107
+  },
+  "cost_usd": null,
+  "wall_s": 5.0
+ }
+}

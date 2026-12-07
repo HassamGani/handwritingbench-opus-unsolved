@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udec1",
+ "correct": 0,
+ "p_accept": 0.005418740957339145,
+ "top5": [
+  [
+   "\ud804\udec1",
+   0.6957
+  ],
+  [
+   "\ud804\udec6",
+   0.1748
+  ],
+  [
+   "\ud804\udebc",
+   0.0479
+  ],
+  [
+   "\ud804\udecb",
+   0.0319
+  ],
+  [
+   "\ud804\udec9",
+   0.0136
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 13,
+ "path_len_px": 793.5,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "khudawadi-v0.4.1",
+ "task_id": "khudawadi.print.112D0",
+ "alphabet": "khudawadi",
+ "variant": "print",
+ "char": "\ud804\uded0",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.21,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

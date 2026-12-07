@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1bd4",
+ "correct": 0,
+ "p_accept": 0.00036244207806374436,
+ "top5": [
+  [
+   "\u1bd4",
+   0.5929
+  ],
+  [
+   "\u1bdd",
+   0.112
+  ],
+  [
+   "\u1bd8",
+   0.0795
+  ],
+  [
+   "\u1be1",
+   0.0744
+  ],
+  [
+   "\u1bd6",
+   0.0363
+  ]
+ ],
+ "pos": [
+  0.985,
+  -0.004
+ ],
+ "n_strokes": 2,
+ "n_points": 6,
+ "path_len_px": 567.3,
+ "extent_px": 215.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "batak-v0.4.1",
+ "task_id": "batak.print.1BD0",
+ "alphabet": "batak",
+ "variant": "print",
+ "char": "\u1bd0",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.17,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1c03",
+ "correct": 1,
+ "p_accept": 0.9998921265611562,
+ "top5": [
+  [
+   "\u1c03",
+   0.9999
+  ],
+  [
+   "\u1c20",
+   0.0001
+  ],
+  [
+   "\u1c04",
+   0.0
+  ],
+  [
+   "\u1c02",
+   0.0
+  ],
+  [
+   "\u1c1e",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.904,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 710.6,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lepcha-v0.4.1",
+ "task_id": "lepcha.print.1C03",
+ "alphabet": "lepcha",
+ "variant": "print",
+ "char": "\u1c03",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.7,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 3.6
+ }
+}

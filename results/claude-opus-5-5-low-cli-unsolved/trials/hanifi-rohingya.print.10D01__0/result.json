@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udd01",
+ "correct": 1,
+ "p_accept": 0.9987339766268735,
+ "top5": [
+  [
+   "\ud803\udd01",
+   0.9987
+  ],
+  [
+   "\ud803\udd00",
+   0.0006
+  ],
+  [
+   "\ud803\udd03",
+   0.0003
+  ],
+  [
+   "\ud803\udd0c",
+   0.0001
+  ],
+  [
+   "\ud803\udd04",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 10,
+ "path_len_px": 378.0,
+ "extent_px": 238.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "hanifi-rohingya-v0.4.1",
+ "task_id": "hanifi-rohingya.print.10D01",
+ "alphabet": "hanifi-rohingya",
+ "variant": "print",
+ "char": "\ud803\udd01",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.95,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

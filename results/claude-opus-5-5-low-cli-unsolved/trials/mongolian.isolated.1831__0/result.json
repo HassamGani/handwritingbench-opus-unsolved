@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1828",
+ "correct": 0,
+ "p_accept": 1.111936173593226e-08,
+ "top5": [
+  [
+   "\u1828",
+   0.9291
+  ],
+  [
+   "\u1821",
+   0.0539
+  ],
+  [
+   "\u183b",
+   0.008
+  ],
+  [
+   "\u1839",
+   0.0038
+  ],
+  [
+   "\u183e",
+   0.0022
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.117
+ ],
+ "n_strokes": 3,
+ "n_points": 12,
+ "path_len_px": 392.3,
+ "extent_px": 259.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "mongolian-v0.4.1",
+ "task_id": "mongolian.isolated.1831",
+ "alphabet": "mongolian",
+ "variant": "isolated",
+ "char": "\u1831",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.07,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 6.0
+ }
+}

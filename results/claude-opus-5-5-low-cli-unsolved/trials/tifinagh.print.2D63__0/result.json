@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u2d44",
+ "correct": 0,
+ "p_accept": 0.09439166650663636,
+ "top5": [
+  [
+   "\u2d44",
+   0.3885
+  ],
+  [
+   "\u2d45",
+   0.1278
+  ],
+  [
+   "\u2d63",
+   0.0944
+  ],
+  [
+   "\u2d5c",
+   0.0812
+  ],
+  [
+   "\u2d56",
+   0.072
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 6,
+ "path_len_px": 492.0,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tifinagh-v0.4.1",
+ "task_id": "tifinagh.print.2D63",
+ "alphabet": "tifinagh",
+ "variant": "print",
+ "char": "\u2d63",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.97,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 6.9
+ }
+}

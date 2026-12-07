@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u13df",
+ "correct": 0,
+ "p_accept": 0.14631856204411628,
+ "top5": [
+  [
+   "\u13df",
+   0.7788
+  ],
+  [
+   "\u13e9",
+   0.1463
+  ],
+  [
+   "\u13ba",
+   0.0222
+  ],
+  [
+   "\u13e8",
+   0.0068
+  ],
+  [
+   "\u13cb",
+   0.004
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.242
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 679.5,
+ "extent_px": 293.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "cherokee-v0.4.1",
+ "task_id": "cherokee.syllabary.13E9",
+ "alphabet": "cherokee",
+ "variant": "syllabary",
+ "char": "\u13e9",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.06,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 32,
+   "cache_read_input_tokens": 4391,
+   "cache_creation_input_tokens": 3923
+  },
+  "cost_usd": null,
+  "wall_s": 6.9
+ }
+}

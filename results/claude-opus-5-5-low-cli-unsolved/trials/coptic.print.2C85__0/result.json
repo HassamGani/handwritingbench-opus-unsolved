@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u2c85",
+ "correct": 1,
+ "p_accept": 0.9547257408952904,
+ "top5": [
+  [
+   "\u2c85",
+   0.9547
+  ],
+  [
+   "\u2c84",
+   0.0348
+  ],
+  [
+   "\u2ca7",
+   0.0017
+  ],
+  [
+   "\u2ca5",
+   0.0013
+  ],
+  [
+   "\u2c9b",
+   0.0008
+  ]
+ ],
+ "pos": [
+  0.729,
+  -0.017
+ ],
+ "n_strokes": 1,
+ "n_points": 6,
+ "path_len_px": 247.0,
+ "extent_px": 169.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "coptic-v0.4.1",
+ "task_id": "coptic.print.2C85",
+ "alphabet": "coptic",
+ "variant": "print",
+ "char": "\u2c85",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.23,
+ "n_actions": 10,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2105
+  },
+  "cost_usd": null,
+  "wall_s": 3.2
+ }
+}

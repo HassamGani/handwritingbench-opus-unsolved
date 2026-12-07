@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0e28",
+ "correct": 1,
+ "p_accept": 0.6845031889932583,
+ "top5": [
+  [
+   "\u0e28",
+   0.6845
+  ],
+  [
+   "\u0e0a",
+   0.1221
+  ],
+  [
+   "\u0e0b",
+   0.1059
+  ],
+  [
+   "\u0e2a",
+   0.0201
+  ],
+  [
+   "\u0e23",
+   0.015
+  ]
+ ],
+ "pos": [
+  1.238,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 21,
+ "path_len_px": 705.8,
+ "extent_px": 292.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "thai-v0.4.1",
+ "task_id": "thai.print.0E28",
+ "alphabet": "thai",
+ "variant": "print",
+ "char": "\u0e28",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 10.41,
+ "n_actions": 28,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 40,
+   "cache_read_input_tokens": 4381,
+   "cache_creation_input_tokens": 4227
+  },
+  "cost_usd": null,
+  "wall_s": 10.4
+ }
+}

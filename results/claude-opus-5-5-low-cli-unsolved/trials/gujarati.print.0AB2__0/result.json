@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0a9c",
+ "correct": 0,
+ "p_accept": 0.044228623675079994,
+ "top5": [
+  [
+   "\u0a9c",
+   0.3384
+  ],
+  [
+   "\u0aa5",
+   0.0797
+  ],
+  [
+   "\u0ab3",
+   0.0782
+  ],
+  [
+   "\u0a96",
+   0.0639
+  ],
+  [
+   "\u0a85",
+   0.0477
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 21,
+ "path_len_px": 921.4,
+ "extent_px": 245.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "gujarati-v0.4.1",
+ "task_id": "gujarati.print.0AB2",
+ "alphabet": "gujarati",
+ "variant": "print",
+ "char": "\u0ab2",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 8.12,
+ "n_actions": 28,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 33,
+   "cache_read_input_tokens": 4390,
+   "cache_creation_input_tokens": 4173
+  },
+  "cost_usd": null,
+  "wall_s": 8.0
+ }
+}

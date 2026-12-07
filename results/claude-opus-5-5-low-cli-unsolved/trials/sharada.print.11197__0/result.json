@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udd91",
+ "correct": 0,
+ "p_accept": 0.0017057697811490556,
+ "top5": [
+  [
+   "\ud804\udd91",
+   0.9981
+  ],
+  [
+   "\ud804\udd97",
+   0.0017
+  ],
+  [
+   "\ud804\udda6",
+   0.0002
+  ],
+  [
+   "\ud804\udd8b",
+   0.0
+  ],
+  [
+   "\ud804\udd92",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 20,
+ "path_len_px": 1079.7,
+ "extent_px": 280.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "sharada-v0.4.1",
+ "task_id": "sharada.print.11197",
+ "alphabet": "sharada",
+ "variant": "print",
+ "char": "\ud804\udd97",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.5,
+ "n_actions": 26,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 5.4
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0639",
+ "correct": 1,
+ "p_accept": 0.994656058251819,
+ "top5": [
+  [
+   "\u0639",
+   0.9947
+  ],
+  [
+   "\u0642",
+   0.0012
+  ],
+  [
+   "\u063a",
+   0.0008
+  ],
+  [
+   "\u0632",
+   0.0005
+  ],
+  [
+   "\u0646",
+   0.0004
+  ]
+ ],
+ "pos": [
+  0.98,
+  -0.395
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 633.5,
+ "extent_px": 320.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "arabic-v0.4.1",
+ "task_id": "arabic.isolated.0639",
+ "alphabet": "arabic",
+ "variant": "isolated",
+ "char": "\u0639",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.82,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2091
+  },
+  "cost_usd": null,
+  "wall_s": 7.8
+ }
+}

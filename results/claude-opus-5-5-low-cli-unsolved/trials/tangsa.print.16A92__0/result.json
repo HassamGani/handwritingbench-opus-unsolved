@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81a\ude97",
+ "correct": 0,
+ "p_accept": 0.0036746464920358168,
+ "top5": [
+  [
+   "\ud81a\ude97",
+   0.3225
+  ],
+  [
+   "\ud81a\ude8a",
+   0.0993
+  ],
+  [
+   "\ud81a\ude91",
+   0.0931
+  ],
+  [
+   "\ud81a\ude8e",
+   0.0549
+  ],
+  [
+   "\ud81a\udeb0",
+   0.0473
+  ]
+ ],
+ "pos": [
+  0.946,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 27,
+ "path_len_px": 970.9,
+ "extent_px": 220.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "tangsa-v0.4.1",
+ "task_id": "tangsa.print.16A92",
+ "alphabet": "tangsa",
+ "variant": "print",
+ "char": "\ud81a\ude92",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.67,
+ "n_actions": 33,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

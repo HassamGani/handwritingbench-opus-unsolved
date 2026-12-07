@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udd28",
+ "correct": 0,
+ "p_accept": 0.006612805649644154,
+ "top5": [
+  [
+   "\ud807\udd28",
+   0.926
+  ],
+  [
+   "\ud807\udd2d",
+   0.0483
+  ],
+  [
+   "\ud807\udd1d",
+   0.0109
+  ],
+  [
+   "\ud807\udd0b",
+   0.0066
+  ],
+  [
+   "\ud807\udd2e",
+   0.0034
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.017
+ ],
+ "n_strokes": 4,
+ "n_points": 15,
+ "path_len_px": 1282.8,
+ "extent_px": 300.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "masaram-gondi-v0.4.1",
+ "task_id": "masaram-gondi.print.11D0B",
+ "alphabet": "masaram-gondi",
+ "variant": "print",
+ "char": "\ud807\udd0b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.17,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2100
+  },
+  "cost_usd": null,
+  "wall_s": 6.1
+ }
+}

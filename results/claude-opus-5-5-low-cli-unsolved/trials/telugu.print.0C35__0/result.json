@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0c30",
+ "correct": 0,
+ "p_accept": 7.91305742562161e-05,
+ "top5": [
+  [
+   "\u0c30",
+   0.9449
+  ],
+  [
+   "\u0c0f",
+   0.0183
+  ],
+  [
+   "\u0c24",
+   0.0101
+  ],
+  [
+   "\u0c38",
+   0.0025
+  ],
+  [
+   "\u0c08",
+   0.0018
+  ]
+ ],
+ "pos": [
+  1.196,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 18,
+ "path_len_px": 712.9,
+ "extent_px": 282.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "telugu-v0.4.1",
+ "task_id": "telugu.print.0C35",
+ "alphabet": "telugu",
+ "variant": "print",
+ "char": "\u0c35",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.99,
+ "n_actions": 24,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2088
+  },
+  "cost_usd": null,
+  "wall_s": 5.9
+ }
+}

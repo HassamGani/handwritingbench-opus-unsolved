@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udd15",
+ "correct": 0,
+ "p_accept": 0.0014897076315996188,
+ "top5": [
+  [
+   "\ud804\udd15",
+   0.7032
+  ],
+  [
+   "\ud804\udd14",
+   0.1511
+  ],
+  [
+   "\ud804\udd0c",
+   0.0561
+  ],
+  [
+   "\ud804\udd26",
+   0.0203
+  ],
+  [
+   "\ud804\udd24",
+   0.0167
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 17,
+ "path_len_px": 815.6,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "chakma-v0.4.1",
+ "task_id": "chakma.print.11104",
+ "alphabet": "chakma",
+ "variant": "print",
+ "char": "\ud804\udd04",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.32,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 6.2
+ }
+}

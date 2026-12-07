@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua859",
+ "correct": 0,
+ "p_accept": 0.022509568879993468,
+ "top5": [
+  [
+   "\ua859",
+   0.911
+  ],
+  [
+   "\ua862",
+   0.0246
+  ],
+  [
+   "\ua86d",
+   0.0225
+  ],
+  [
+   "\ua86e",
+   0.011
+  ],
+  [
+   "\ua85b",
+   0.0095
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 6,
+ "path_len_px": 888.7,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "phags-pa-v0.4.1",
+ "task_id": "phags-pa.print.A86D",
+ "alphabet": "phags-pa",
+ "variant": "print",
+ "char": "\ua86d",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.29,
+ "n_actions": 10,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2098
+  },
+  "cost_usd": null,
+  "wall_s": 4.2
+ }
+}

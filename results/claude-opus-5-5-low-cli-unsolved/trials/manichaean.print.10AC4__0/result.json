@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udedd",
+ "correct": 0,
+ "p_accept": 0.00016266764453115012,
+ "top5": [
+  [
+   "\ud802\udedd",
+   0.4202
+  ],
+  [
+   "\ud802\uded1",
+   0.2226
+  ],
+  [
+   "\ud802\udece",
+   0.2142
+  ],
+  [
+   "\ud802\uded2",
+   0.0622
+  ],
+  [
+   "\ud802\udec9",
+   0.047
+  ]
+ ],
+ "pos": [
+  1.0,
+  -0.524
+ ],
+ "n_strokes": 2,
+ "n_points": 15,
+ "path_len_px": 557.2,
+ "extent_px": 308.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "manichaean-v0.4.1",
+ "task_id": "manichaean.print.10AC4",
+ "alphabet": "manichaean",
+ "variant": "print",
+ "char": "\ud802\udec4",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.18,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

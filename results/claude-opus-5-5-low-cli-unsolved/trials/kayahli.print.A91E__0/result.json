@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua91f",
+ "correct": 0,
+ "p_accept": 0.13890792066216512,
+ "top5": [
+  [
+   "\ua91f",
+   0.8042
+  ],
+  [
+   "\ua91e",
+   0.1389
+  ],
+  [
+   "\ua91a",
+   0.029
+  ],
+  [
+   "\ua911",
+   0.0106
+  ],
+  [
+   "\ua91c",
+   0.0091
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.554
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 1164.6,
+ "extent_px": 368.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kayahli-v0.4.1",
+ "task_id": "kayahli.print.A91E",
+ "alphabet": "kayahli",
+ "variant": "print",
+ "char": "\ua91e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.95,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.9
+ }
+}

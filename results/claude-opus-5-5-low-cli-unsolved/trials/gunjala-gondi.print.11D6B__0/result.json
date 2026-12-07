@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udd82",
+ "correct": 0,
+ "p_accept": 0.019708709121623605,
+ "top5": [
+  [
+   "\ud807\udd82",
+   0.366
+  ],
+  [
+   "\ud807\udd67",
+   0.2873
+  ],
+  [
+   "\ud807\udd68",
+   0.1937
+  ],
+  [
+   "\ud807\udd6a",
+   0.0664
+  ],
+  [
+   "\ud807\udd62",
+   0.0391
+  ]
+ ],
+ "pos": [
+  1.488,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 23,
+ "path_len_px": 1154.8,
+ "extent_px": 350.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "gunjala-gondi-v0.4.1",
+ "task_id": "gunjala-gondi.print.11D6B",
+ "alphabet": "gunjala-gondi",
+ "variant": "print",
+ "char": "\ud807\udd6b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.0,
+ "n_actions": 31,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 5.9
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1709",
+ "correct": 0,
+ "p_accept": 5.811492985147941e-05,
+ "top5": [
+  [
+   "\u1709",
+   0.4656
+  ],
+  [
+   "\u170b",
+   0.3812
+  ],
+  [
+   "\u170c",
+   0.0776
+  ],
+  [
+   "\u1703",
+   0.0596
+  ],
+  [
+   "\u1702",
+   0.0086
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 1066.7,
+ "extent_px": 460.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tagalog-v0.4.1",
+ "task_id": "tagalog.print.1707",
+ "alphabet": "tagalog",
+ "variant": "print",
+ "char": "\u1707",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.69,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 5.6
+ }
+}

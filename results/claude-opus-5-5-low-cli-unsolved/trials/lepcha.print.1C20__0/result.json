@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1c06",
+ "correct": 0,
+ "p_accept": 1.4303190631975436e-06,
+ "top5": [
+  [
+   "\u1c06",
+   0.8335
+  ],
+  [
+   "\u1c23",
+   0.1203
+  ],
+  [
+   "\u1c1f",
+   0.0441
+  ],
+  [
+   "\u1c04",
+   0.0013
+  ],
+  [
+   "\u1c15",
+   0.0004
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 20,
+ "path_len_px": 846.9,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lepcha-v0.4.1",
+ "task_id": "lepcha.print.1C20",
+ "alphabet": "lepcha",
+ "variant": "print",
+ "char": "\u1c20",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.72,
+ "n_actions": 24,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udc28",
+ "correct": 1,
+ "p_accept": 0.9001280657955081,
+ "top5": [
+  [
+   "\ud803\udc28",
+   0.9001
+  ],
+  [
+   "\ud803\udc2a",
+   0.0681
+  ],
+  [
+   "\ud803\udc1d",
+   0.0101
+  ],
+  [
+   "\ud803\udc3d",
+   0.003
+  ],
+  [
+   "\ud803\udc23",
+   0.0025
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 5,
+ "path_len_px": 290.1,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "old-turkic-v0.4.1",
+ "task_id": "old-turkic.print.10C28",
+ "alphabet": "old-turkic",
+ "variant": "print",
+ "char": "\ud803\udc28",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.37,
+ "n_actions": 9,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

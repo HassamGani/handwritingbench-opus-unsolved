@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udfbf",
+ "correct": 0,
+ "p_accept": 7.336038896584514e-08,
+ "top5": [
+  [
+   "\ud803\udfbf",
+   0.6919
+  ],
+  [
+   "\ud803\udfb6",
+   0.1121
+  ],
+  [
+   "\ud803\udfb2",
+   0.0468
+  ],
+  [
+   "\ud803\udfb4",
+   0.0427
+  ],
+  [
+   "\ud803\udfb9",
+   0.0317
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 497.8,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "chorasmian-v0.4.1",
+ "task_id": "chorasmian.print.10FBD",
+ "alphabet": "chorasmian",
+ "variant": "print",
+ "char": "\ud803\udfbd",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.16,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 4.0
+ }
+}

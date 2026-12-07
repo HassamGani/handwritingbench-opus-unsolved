@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udf12",
+ "correct": 0,
+ "p_accept": 0.0008300090003945598,
+ "top5": [
+  [
+   "\ud807\udf12",
+   0.9506
+  ],
+  [
+   "\ud807\udf25",
+   0.0132
+  ],
+  [
+   "\ud807\udf14",
+   0.0105
+  ],
+  [
+   "\ud807\udf24",
+   0.0075
+  ],
+  [
+   "\ud807\udf2f",
+   0.0034
+  ]
+ ],
+ "pos": [
+  1.015,
+  -0.025
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 688.8,
+ "extent_px": 180.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kawi-v0.4.1",
+ "task_id": "kawi.print.11F29",
+ "alphabet": "kawi",
+ "variant": "print",
+ "char": "\ud807\udf29",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.6,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.5
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0b87",
+ "correct": 1,
+ "p_accept": 0.3599376650720675,
+ "top5": [
+  [
+   "\u0b87",
+   0.3599
+  ],
+  [
+   "\u0b90",
+   0.1757
+  ],
+  [
+   "\u0bb1",
+   0.1728
+  ],
+  [
+   "\u0bb0",
+   0.0645
+  ],
+  [
+   "\u0b9e",
+   0.0631
+  ]
+ ],
+ "pos": [
+  1.003,
+  -0.376
+ ],
+ "n_strokes": 1,
+ "n_points": 25,
+ "path_len_px": 817.0,
+ "extent_px": 205.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tamil-v0.4.1",
+ "task_id": "tamil.print.0B87",
+ "alphabet": "tamil",
+ "variant": "print",
+ "char": "\u0b87",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.55,
+ "n_actions": 29,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 6.4
+ }
+}

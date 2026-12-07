@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\udcaf",
+ "correct": 0,
+ "p_accept": 0.0001756758693749706,
+ "top5": [
+  [
+   "\ud806\udcaf",
+   0.7997
+  ],
+  [
+   "\ud806\udcd1",
+   0.0571
+  ],
+  [
+   "\ud806\udca4",
+   0.0421
+  ],
+  [
+   "\ud806\udcdd",
+   0.0244
+  ],
+  [
+   "\ud806\udcbe",
+   0.013
+  ]
+ ],
+ "pos": [
+  0.8,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 7,
+ "path_len_px": 311.5,
+ "extent_px": 185.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "warang-citi-v0.4.1",
+ "task_id": "warang-citi.print.118D4",
+ "alphabet": "warang-citi",
+ "variant": "print",
+ "char": "\ud806\udcd4",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.36,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2107
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

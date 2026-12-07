@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\ude1a",
+ "correct": 0,
+ "p_accept": 0.001475778324585978,
+ "top5": [
+  [
+   "\ud806\ude1a",
+   0.8753
+  ],
+  [
+   "\ud806\ude13",
+   0.0328
+  ],
+  [
+   "\ud806\ude12",
+   0.0176
+  ],
+  [
+   "\ud806\ude2f",
+   0.01
+  ],
+  [
+   "\ud806\ude15",
+   0.0084
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 7,
+ "path_len_px": 790.0,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "zanabazar-square-v0.4.1",
+ "task_id": "zanabazar-square.print.11A0E",
+ "alphabet": "zanabazar-square",
+ "variant": "print",
+ "char": "\ud806\ude0e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.98,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2100
+  },
+  "cost_usd": null,
+  "wall_s": 4.9
+ }
+}

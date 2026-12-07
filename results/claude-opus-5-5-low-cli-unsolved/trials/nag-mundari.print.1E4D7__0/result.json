@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud839\udcde",
+ "correct": 0,
+ "p_accept": 0.002253885277943829,
+ "top5": [
+  [
+   "\ud839\udcde",
+   0.4867
+  ],
+  [
+   "\ud839\udce3",
+   0.3749
+  ],
+  [
+   "\ud839\udce7",
+   0.0691
+  ],
+  [
+   "\ud839\udcdd",
+   0.0092
+  ],
+  [
+   "\ud839\udcdc",
+   0.0082
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 17,
+ "path_len_px": 663.2,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "nag-mundari-v0.4.1",
+ "task_id": "nag-mundari.print.1E4D7",
+ "alphabet": "nag-mundari",
+ "variant": "print",
+ "char": "\ud839\udcd7",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.05,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.0
+ }
+}

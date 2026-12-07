@@ -1,0 +1,61 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0720",
+ "correct": 0,
+ "p_accept": 0.0002412335597909987,
+ "top5": [
+  [
+   "\u0720",
+   0.9698
+  ],
+  [
+   "\u0728",
+   0.0172
+  ],
+  [
+   "\u0710",
+   0.003
+  ],
+  [
+   "\u0719",
+   0.0017
+  ],
+  [
+   "\u0726",
+   0.0009
+  ]
+ ],
+ "n_strokes": 1,
+ "n_points": 10,
+ "path_len_px": 369.2,
+ "extent_px": 205.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": null,
+ "retrace_frac": 0.0,
+ "scorer": "syriac-v0.4.1",
+ "task_id": "syriac.madnhaya.0713",
+ "alphabet": "syriac",
+ "variant": "madnhaya",
+ "char": "\u0713",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.22,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2107
+  },
+  "cost_usd": null,
+  "wall_s": 5.2
+ }
+}

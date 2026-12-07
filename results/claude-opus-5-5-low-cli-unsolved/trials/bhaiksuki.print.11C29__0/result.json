@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udc2a",
+ "correct": 0,
+ "p_accept": 0.024092279041504364,
+ "top5": [
+  [
+   "\ud807\udc2a",
+   0.5015
+  ],
+  [
+   "\ud807\udc1f",
+   0.2608
+  ],
+  [
+   "\ud807\udc1b",
+   0.1373
+  ],
+  [
+   "\ud807\udc08",
+   0.0432
+  ],
+  [
+   "\ud807\udc29",
+   0.0241
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 15,
+ "path_len_px": 886.1,
+ "extent_px": 300.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "bhaiksuki-v0.4.1",
+ "task_id": "bhaiksuki.print.11C29",
+ "alphabet": "bhaiksuki",
+ "variant": "print",
+ "char": "\ud807\udc29",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.62,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.5
+ }
+}

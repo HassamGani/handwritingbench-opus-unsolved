@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\udf3f",
+ "correct": 1,
+ "p_accept": 0.9910305586933957,
+ "top5": [
+  [
+   "\ud800\udf3f",
+   0.991
+  ],
+  [
+   "\ud800\udf40",
+   0.0085
+  ],
+  [
+   "\ud800\udf48",
+   0.0002
+  ],
+  [
+   "\ud800\udf37",
+   0.0001
+  ],
+  [
+   "\ud800\udf32",
+   0.0001
+  ]
+ ],
+ "pos": [
+  1.017,
+  -0.017
+ ],
+ "n_strokes": 1,
+ "n_points": 11,
+ "path_len_px": 592.9,
+ "extent_px": 238.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "gothic-v0.4.1",
+ "task_id": "gothic.print.1033F",
+ "alphabet": "gothic",
+ "variant": "print",
+ "char": "\ud800\udf3f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.77,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 9,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 3.6
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\ude88",
+ "correct": 0,
+ "p_accept": 7.417157037205733e-10,
+ "top5": [
+  [
+   "\ud803\ude88",
+   0.3627
+  ],
+  [
+   "\ud803\ude9f",
+   0.2284
+  ],
+  [
+   "\ud803\ude8a",
+   0.2258
+  ],
+  [
+   "\ud803\udea4",
+   0.1148
+  ],
+  [
+   "\ud803\ude84",
+   0.012
+  ]
+ ],
+ "pos": [
+  0.982,
+  -0.009
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 540.3,
+ "extent_px": 215.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "yezidi-v0.4.1",
+ "task_id": "yezidi.print.10E9D",
+ "alphabet": "yezidi",
+ "variant": "print",
+ "char": "\ud803\ude9d",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.45,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2100
+  },
+  "cost_usd": null,
+  "wall_s": 5.4
+ }
+}

@@ -1,0 +1,28 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+-- georgian.mkhedruli.10D1  trial 0  pred=ნ  p=0.00
+-- georgian.mkhedruli.10D2  trial 0  pred=ა  p=0.00
+-- georgian.mkhedruli.10D3  trial 0  pred=ზ  p=0.00
+-- georgian.mkhedruli.10D4  trial 0  pred=ა  p=0.00
+-- georgian.mkhedruli.10D6  trial 0  pred=ვ  p=0.00
+-- georgian.mkhedruli.10D9  trial 0  pred=ვ  p=0.00
+-- georgian.mkhedruli.10DA  trial 0  pred=თ  p=0.00
+-- georgian.mkhedruli.10DC  trial 0  pred=ა  p=0.00
+ok georgian.mkhedruli.10DD  trial 0  pred=ო  p=1.00
+-- georgian.mkhedruli.10DE  trial 0  pred=ა  p=0.00
+-- georgian.mkhedruli.10E0  trial 0  pred=ი  p=0.00
+-- georgian.mkhedruli.10E2  trial 0  pred=უ  p=0.00
+-- georgian.mkhedruli.10E3  trial 0  pred=ა  p=0.00
+-- georgian.mkhedruli.10E4  trial 0  pred=ხ  p=0.00
+-- georgian.mkhedruli.10E5  trial 0  pred=ვ  p=0.00
+-- georgian.mkhedruli.10E6  trial 0  pred=თ  p=0.00
+-- georgian.mkhedruli.10E8  trial 0  pred=მ  p=0.05
+ok georgian.mkhedruli.10E9  trial 0  pred=ჩ  p=0.71
+-- georgian.mkhedruli.10EA  trial 0  pred=ა  p=0.01
+-- georgian.mkhedruli.10EB  trial 0  pred=მ  p=0.00
+-- georgian.mkhedruli.10EC  trial 0  pred=თ  p=0.00
+ok georgian.mkhedruli.10ED  trial 0  pred=ჭ  p=0.62
+-- georgian.mkhedruli.10EF  trial 0  pred=ვ  p=0.03
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+
+accuracy 0.130 ± 0.072  p_accept 0.106  invalid 0.00  -> runs/claude-opus-5-5-low-cli-unsolved/w23
+continuity 0.953  stroke ratio 1.000  retraced 0.047  (3 correct letters, not graded)

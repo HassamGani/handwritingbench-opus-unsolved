@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1968",
+ "correct": 0,
+ "p_accept": 0.0019040052117831009,
+ "top5": [
+  [
+   "\u1968",
+   0.8884
+  ],
+  [
+   "\u1950",
+   0.039
+  ],
+  [
+   "\u1954",
+   0.0281
+  ],
+  [
+   "\u1953",
+   0.0161
+  ],
+  [
+   "\u1956",
+   0.0056
+  ]
+ ],
+ "pos": [
+  1.01,
+  -0.032
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 365.5,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tai-le-v0.4.1",
+ "task_id": "tai-le.print.196C",
+ "alphabet": "tai-le",
+ "variant": "print",
+ "char": "\u196c",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.55,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

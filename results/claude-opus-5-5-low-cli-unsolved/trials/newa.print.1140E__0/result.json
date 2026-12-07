@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\udc0e",
+ "correct": 1,
+ "p_accept": 0.9923529002340336,
+ "top5": [
+  [
+   "\ud805\udc0e",
+   0.9924
+  ],
+  [
+   "\ud805\udc2a",
+   0.0055
+  ],
+  [
+   "\ud805\udc05",
+   0.0006
+  ],
+  [
+   "\ud805\udc2d",
+   0.0004
+  ],
+  [
+   "\ud805\udc24",
+   0.0002
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 4,
+ "n_points": 15,
+ "path_len_px": 835.2,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "newa-v0.4.1",
+ "task_id": "newa.print.1140E",
+ "alphabet": "newa",
+ "variant": "print",
+ "char": "\ud805\udc0e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.18,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 6.1
+ }
+}

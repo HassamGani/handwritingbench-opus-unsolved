@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udda2",
+ "correct": 1,
+ "p_accept": 0.946230492162493,
+ "top5": [
+  [
+   "\ud802\udda2",
+   0.9462
+  ],
+  [
+   "\ud802\uddac",
+   0.0179
+  ],
+  [
+   "\ud802\uddb5",
+   0.0101
+  ],
+  [
+   "\ud802\uddb0",
+   0.0042
+  ],
+  [
+   "\ud802\uddb1",
+   0.0023
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 8,
+ "path_len_px": 500.8,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "meroitic-cursive-v0.4.1",
+ "task_id": "meroitic-cursive.print.109A2",
+ "alphabet": "meroitic-cursive",
+ "variant": "print",
+ "char": "\ud802\udda2",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.4,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

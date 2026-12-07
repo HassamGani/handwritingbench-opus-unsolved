@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0569",
+ "correct": 1,
+ "p_accept": 0.9312307309193164,
+ "top5": [
+  [
+   "\u0569",
+   0.9312
+  ],
+  [
+   "\u0584",
+   0.0142
+  ],
+  [
+   "\u0563",
+   0.0087
+  ],
+  [
+   "\u0562",
+   0.0086
+  ],
+  [
+   "\u0581",
+   0.0082
+  ]
+ ],
+ "pos": [
+  0.721,
+  -0.388
+ ],
+ "n_strokes": 1,
+ "n_points": 17,
+ "path_len_px": 664.7,
+ "extent_px": 256.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "armenian-v0.4.1",
+ "task_id": "armenian.print.0569",
+ "alphabet": "armenian",
+ "variant": "print",
+ "char": "\u0569",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.08,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 6.0
+ }
+}

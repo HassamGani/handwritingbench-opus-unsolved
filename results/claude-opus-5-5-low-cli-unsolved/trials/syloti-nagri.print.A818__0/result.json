@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua81b",
+ "correct": 0,
+ "p_accept": 0.10948464166685092,
+ "top5": [
+  [
+   "\ua81b",
+   0.4598
+  ],
+  [
+   "\ua80f",
+   0.3016
+  ],
+  [
+   "\ua818",
+   0.1095
+  ],
+  [
+   "\ua810",
+   0.0522
+  ],
+  [
+   "\ua81d",
+   0.021
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 15,
+ "path_len_px": 1081.6,
+ "extent_px": 280.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "syloti-nagri-v0.4.1",
+ "task_id": "syloti-nagri.print.A818",
+ "alphabet": "syloti-nagri",
+ "variant": "print",
+ "char": "\ua818",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.01,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2098
+  },
+  "cost_usd": null,
+  "wall_s": 4.9
+ }
+}

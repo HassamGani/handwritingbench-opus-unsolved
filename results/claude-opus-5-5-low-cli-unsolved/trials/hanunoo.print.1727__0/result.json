@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1731",
+ "correct": 0,
+ "p_accept": 1.0896082608012011e-07,
+ "top5": [
+  [
+   "\u1731",
+   0.9771
+  ],
+  [
+   "\u1720",
+   0.0228
+  ],
+  [
+   "\u172b",
+   0.0
+  ],
+  [
+   "\u1723",
+   0.0
+  ],
+  [
+   "\u1722",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 8,
+ "path_len_px": 361.4,
+ "extent_px": 232.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "hanunoo-v0.4.1",
+ "task_id": "hanunoo.print.1727",
+ "alphabet": "hanunoo",
+ "variant": "print",
+ "char": "\u1727",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.32,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 5.2
+ }
+}

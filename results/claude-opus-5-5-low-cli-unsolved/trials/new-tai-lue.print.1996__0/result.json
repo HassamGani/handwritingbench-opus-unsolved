@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1992",
+ "correct": 0,
+ "p_accept": 1.1146731155273383e-07,
+ "top5": [
+  [
+   "\u1992",
+   0.2834
+  ],
+  [
+   "\u1995",
+   0.2386
+  ],
+  [
+   "\u199e",
+   0.1921
+  ],
+  [
+   "\u1988",
+   0.188
+  ],
+  [
+   "\u198e",
+   0.0324
+  ]
+ ],
+ "pos": [
+  0.994,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 19,
+ "path_len_px": 709.9,
+ "extent_px": 210.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "new-tai-lue-v0.4.1",
+ "task_id": "new-tai-lue.print.1996",
+ "alphabet": "new-tai-lue",
+ "variant": "print",
+ "char": "\u1996",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.63,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u168d",
+ "correct": 0,
+ "p_accept": 1.2207783745647901e-05,
+ "top5": [
+  [
+   "\u168d",
+   0.2637
+  ],
+  [
+   "\u168b",
+   0.1568
+  ],
+  [
+   "\u168f",
+   0.1347
+  ],
+  [
+   "\u168c",
+   0.1186
+  ],
+  [
+   "\u1688",
+   0.094
+  ]
+ ],
+ "pos": [
+  1.012,
+  -0.013
+ ],
+ "n_strokes": 4,
+ "n_points": 8,
+ "path_len_px": 1198.0,
+ "extent_px": 490.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "ogham-v0.4.1",
+ "task_id": "ogham.print.1687",
+ "alphabet": "ogham",
+ "variant": "print",
+ "char": "\u1687",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.0,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 5.8
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\udf80",
+ "correct": 0,
+ "p_accept": 2.0113984511621039e-07,
+ "top5": [
+  [
+   "\ud800\udf80",
+   0.9301
+  ],
+  [
+   "\ud800\udf8b",
+   0.0347
+  ],
+  [
+   "\ud800\udf8d",
+   0.0145
+  ],
+  [
+   "\ud800\udf87",
+   0.0057
+  ],
+  [
+   "\ud800\udf92",
+   0.0033
+  ]
+ ],
+ "pos": [
+  0.946,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 12,
+ "path_len_px": 640.5,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "ugaritic-v0.4.1",
+ "task_id": "ugaritic.print.1038F",
+ "alphabet": "ugaritic",
+ "variant": "print",
+ "char": "\ud800\udf8f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.2,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

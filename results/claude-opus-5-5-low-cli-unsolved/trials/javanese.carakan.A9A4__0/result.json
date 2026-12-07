@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua992",
+ "correct": 0,
+ "p_accept": 1.68360432388505e-05,
+ "top5": [
+  [
+   "\ua992",
+   0.9989
+  ],
+  [
+   "\ua9ab",
+   0.0005
+  ],
+  [
+   "\ua9a0",
+   0.0001
+  ],
+  [
+   "\ua9ad",
+   0.0001
+  ],
+  [
+   "\ua99d",
+   0.0001
+  ]
+ ],
+ "pos": [
+  1.009,
+  -0.022
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 1269.6,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.28,
+ "stroke_ratio": 1.0,
+ "continuity": 0.72,
+ "scorer": "javanese-v0.4.1",
+ "task_id": "javanese.carakan.A9A4",
+ "alphabet": "javanese",
+ "variant": "carakan",
+ "char": "\ua9a4",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.46,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

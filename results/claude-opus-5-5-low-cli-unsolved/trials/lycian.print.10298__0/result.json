@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\ude84",
+ "correct": 0,
+ "p_accept": 0.007080854219696544,
+ "top5": [
+  [
+   "\ud800\ude84",
+   0.9836
+  ],
+  [
+   "\ud800\ude98",
+   0.0071
+  ],
+  [
+   "\ud800\ude9a",
+   0.0028
+  ],
+  [
+   "\ud800\ude9b",
+   0.0019
+  ],
+  [
+   "\ud800\ude9c",
+   0.0013
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 9,
+ "path_len_px": 404.7,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lycian-v0.4.1",
+ "task_id": "lycian.print.10298",
+ "alphabet": "lycian",
+ "variant": "print",
+ "char": "\ud800\ude98",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.24,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2089
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

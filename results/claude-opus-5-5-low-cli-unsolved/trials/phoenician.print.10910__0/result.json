@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udd10",
+ "correct": 1,
+ "p_accept": 0.6406133546510339,
+ "top5": [
+  [
+   "\ud802\udd10",
+   0.6406
+  ],
+  [
+   "\ud802\udd02",
+   0.2821
+  ],
+  [
+   "\ud802\udd07",
+   0.0096
+  ],
+  [
+   "\ud802\udd04",
+   0.0087
+  ],
+  [
+   "\ud802\udd00",
+   0.0073
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 319.7,
+ "extent_px": 236.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "phoenician-v0.4.1",
+ "task_id": "phoenician.print.10910",
+ "alphabet": "phoenician",
+ "variant": "print",
+ "char": "\ud802\udd10",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.64,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 9,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 4.5
+ }
+}

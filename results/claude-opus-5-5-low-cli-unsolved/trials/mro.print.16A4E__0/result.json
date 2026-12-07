@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81a\ude5d",
+ "correct": 0,
+ "p_accept": 1.0531248214082827e-16,
+ "top5": [
+  [
+   "\ud81a\ude5d",
+   0.9998
+  ],
+  [
+   "\ud81a\ude54",
+   0.0002
+  ],
+  [
+   "\ud81a\ude5c",
+   0.0
+  ],
+  [
+   "\ud81a\ude43",
+   0.0
+  ],
+  [
+   "\ud81a\ude55",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 14,
+ "path_len_px": 594.0,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "mro-v0.4.1",
+ "task_id": "mro.print.16A4E",
+ "alphabet": "mro",
+ "variant": "print",
+ "char": "\ud81a\ude4e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.09,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 5.0
+ }
+}

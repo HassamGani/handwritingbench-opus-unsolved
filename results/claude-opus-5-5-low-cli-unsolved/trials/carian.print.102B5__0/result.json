@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\udeb4",
+ "correct": 0,
+ "p_accept": 0.0017177127049973317,
+ "top5": [
+  [
+   "\ud800\udeb4",
+   0.704
+  ],
+  [
+   "\ud800\udecc",
+   0.182
+  ],
+  [
+   "\ud800\uded0",
+   0.0391
+  ],
+  [
+   "\ud800\udec6",
+   0.007
+  ],
+  [
+   "\ud800\udec4",
+   0.0053
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 7,
+ "path_len_px": 503.7,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "carian-v0.4.1",
+ "task_id": "carian.print.102B5",
+ "alphabet": "carian",
+ "variant": "print",
+ "char": "\ud800\udeb5",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.04,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 6.0
+ }
+}

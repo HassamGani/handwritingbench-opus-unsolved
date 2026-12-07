@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1a23",
+ "correct": 1,
+ "p_accept": 0.5478626195086758,
+ "top5": [
+  [
+   "\u1a23",
+   0.5479
+  ],
+  [
+   "\u1a3b",
+   0.2513
+  ],
+  [
+   "\u1a41",
+   0.1637
+  ],
+  [
+   "\u1a45",
+   0.0226
+  ],
+  [
+   "\u1a26",
+   0.0078
+  ]
+ ],
+ "pos": [
+  1.02,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 14,
+ "path_len_px": 542.5,
+ "extent_px": 188.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tai-tham-v0.4.1",
+ "task_id": "tai-tham.print.1A23",
+ "alphabet": "tai-tham",
+ "variant": "print",
+ "char": "\u1a23",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.88,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.8
+ }
+}

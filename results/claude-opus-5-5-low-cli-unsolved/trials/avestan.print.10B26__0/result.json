@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udf0a",
+ "correct": 0,
+ "p_accept": 1.1564072103042375e-15,
+ "top5": [
+  [
+   "\ud802\udf0a",
+   0.5894
+  ],
+  [
+   "\ud802\udf14",
+   0.1671
+  ],
+  [
+   "\ud802\udf25",
+   0.0859
+  ],
+  [
+   "\ud802\udf15",
+   0.0669
+  ],
+  [
+   "\ud802\udf19",
+   0.0236
+  ]
+ ],
+ "pos": [
+  1.01,
+  -0.015
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 236.7,
+ "extent_px": 184.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "avestan-v0.4.1",
+ "task_id": "avestan.print.10B26",
+ "alphabet": "avestan",
+ "variant": "print",
+ "char": "\ud802\udf26",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.78,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

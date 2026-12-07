@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udf8d",
+ "correct": 0,
+ "p_accept": 0.0005323047653432722,
+ "top5": [
+  [
+   "\ud802\udf8d",
+   0.9836
+  ],
+  [
+   "\ud802\udf80",
+   0.011
+  ],
+  [
+   "\ud802\udf87",
+   0.0014
+  ],
+  [
+   "\ud802\udf88",
+   0.0014
+  ],
+  [
+   "\ud802\udf8e",
+   0.0009
+  ]
+ ],
+ "pos": [
+  0.643,
+  -0.019
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 372.3,
+ "extent_px": 245.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "psalter-pahlavi-v0.4.1",
+ "task_id": "psalter-pahlavi.print.10B81",
+ "alphabet": "psalter-pahlavi",
+ "variant": "print",
+ "char": "\ud802\udf81",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.92,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 9,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 3.8
+ }
+}

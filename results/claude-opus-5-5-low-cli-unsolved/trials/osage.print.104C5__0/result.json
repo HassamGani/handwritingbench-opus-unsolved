@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\udccb",
+ "correct": 0,
+ "p_accept": 0.07666141596572645,
+ "top5": [
+  [
+   "\ud801\udccb",
+   0.1087
+  ],
+  [
+   "\ud801\udcc9",
+   0.0952
+  ],
+  [
+   "\ud801\udcb3",
+   0.0853
+  ],
+  [
+   "\ud801\udcc4",
+   0.083
+  ],
+  [
+   "\ud801\udcbf",
+   0.0809
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 11,
+ "path_len_px": 561.6,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "osage-v0.4.1",
+ "task_id": "osage.print.104C5",
+ "alphabet": "osage",
+ "variant": "print",
+ "char": "\ud801\udcc5",
+ "case": "upper",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.32,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2106
+  },
+  "cost_usd": null,
+  "wall_s": 7.2
+ }
+}

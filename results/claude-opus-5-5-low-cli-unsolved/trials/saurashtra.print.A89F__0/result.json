@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua884",
+ "correct": 0,
+ "p_accept": 3.912822517212313e-10,
+ "top5": [
+  [
+   "\ua884",
+   1.0
+  ],
+  [
+   "\ua883",
+   0.0
+  ],
+  [
+   "\ua8a4",
+   0.0
+  ],
+  [
+   "\ua885",
+   0.0
+  ],
+  [
+   "\ua895",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 22,
+ "path_len_px": 926.7,
+ "extent_px": 275.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "saurashtra-v0.4.1",
+ "task_id": "saurashtra.print.A89F",
+ "alphabet": "saurashtra",
+ "variant": "print",
+ "char": "\ua89f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.91,
+ "n_actions": 28,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 5.8
+ }
+}

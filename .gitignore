@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+/data/
+runs/
+*.egg-info/
+.DS_Store
+models/*-v0.3*.onnx
+models/*-v0.4*.onnx
+.env
+models/*-xens.*
+models/*-xpre.*

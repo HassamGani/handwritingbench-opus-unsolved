@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81a\udf27",
+ "correct": 0,
+ "p_accept": 0.006803355719731545,
+ "top5": [
+  [
+   "\ud81a\udf27",
+   0.5591
+  ],
+  [
+   "\ud81a\udf12",
+   0.185
+  ],
+  [
+   "\ud81a\udf19",
+   0.0734
+  ],
+  [
+   "\ud81a\udf28",
+   0.037
+  ],
+  [
+   "\ud81a\udf0c",
+   0.0355
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 656.7,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "pahawh-hmong-v0.4.1",
+ "task_id": "pahawh-hmong.print.16B2D",
+ "alphabet": "pahawh-hmong",
+ "variant": "print",
+ "char": "\ud81a\udf2d",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.89,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 4,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0d10",
+ "correct": 0,
+ "p_accept": 0.035037475117445954,
+ "top5": [
+  [
+   "\u0d10",
+   0.3631
+  ],
+  [
+   "\u0d08",
+   0.2952
+  ],
+  [
+   "\u0d2c",
+   0.2742
+  ],
+  [
+   "\u0d06",
+   0.035
+  ],
+  [
+   "\u0d18",
+   0.0163
+  ]
+ ],
+ "pos": [
+  1.017,
+  -0.432
+ ],
+ "n_strokes": 2,
+ "n_points": 34,
+ "path_len_px": 1208.2,
+ "extent_px": 410.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "malayalam-v0.4.1",
+ "task_id": "malayalam.print.0D06",
+ "alphabet": "malayalam",
+ "variant": "print",
+ "char": "\u0d06",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 8.26,
+ "n_actions": 41,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 41,
+   "cache_read_input_tokens": 4386,
+   "cache_creation_input_tokens": 4160
+  },
+  "cost_usd": null,
+  "wall_s": 8.2
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0e9d",
+ "correct": 0,
+ "p_accept": 0.001880446058731261,
+ "top5": [
+  [
+   "\u0e9d",
+   0.9971
+  ],
+  [
+   "\u0e9f",
+   0.0019
+  ],
+  [
+   "\u0e9b",
+   0.0007
+  ],
+  [
+   "\u0ea2",
+   0.0001
+  ],
+  [
+   "\u0eaa",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.279,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 926.1,
+ "extent_px": 302.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lao-v0.4.1",
+ "task_id": "lao.print.0E9F",
+ "alphabet": "lao",
+ "variant": "print",
+ "char": "\u0e9f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.33,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.2
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u176e",
+ "correct": 0,
+ "p_accept": 0.00021196359548715122,
+ "top5": [
+  [
+   "\u176e",
+   0.7795
+  ],
+  [
+   "\u1765",
+   0.2091
+  ],
+  [
+   "\u1770",
+   0.005
+  ],
+  [
+   "\u176f",
+   0.0025
+  ],
+  [
+   "\u1763",
+   0.0018
+  ]
+ ],
+ "pos": [
+  0.738,
+  -0.004
+ ],
+ "n_strokes": 1,
+ "n_points": 15,
+ "path_len_px": 677.0,
+ "extent_px": 400.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tagbanwa-v0.4.1",
+ "task_id": "tagbanwa.print.1766",
+ "alphabet": "tagbanwa",
+ "variant": "print",
+ "char": "\u1766",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.52,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2098
+  },
+  "cost_usd": null,
+  "wall_s": 5.4
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81b\ude74",
+ "correct": 0,
+ "p_accept": 0.20110973847482128,
+ "top5": [
+  [
+   "\ud81b\ude74",
+   0.65
+  ],
+  [
+   "\ud81b\ude41",
+   0.2011
+  ],
+  [
+   "\ud81b\ude7f",
+   0.0622
+  ],
+  [
+   "\ud81b\ude54",
+   0.0163
+  ],
+  [
+   "\ud81b\ude58",
+   0.0086
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.004
+ ],
+ "n_strokes": 1,
+ "n_points": 10,
+ "path_len_px": 468.8,
+ "extent_px": 233.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "medefaidrin-v0.4.1",
+ "task_id": "medefaidrin.print.16E41",
+ "alphabet": "medefaidrin",
+ "variant": "print",
+ "char": "\ud81b\ude41",
+ "case": "upper",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.77,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2106
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\ude93",
+ "correct": 0,
+ "p_accept": 6.253093640517696e-13,
+ "top5": [
+  [
+   "\ud802\ude93",
+   0.9964
+  ],
+  [
+   "\ud802\ude84",
+   0.0029
+  ],
+  [
+   "\ud802\ude8f",
+   0.0004
+  ],
+  [
+   "\ud802\ude85",
+   0.0002
+  ],
+  [
+   "\ud802\ude9b",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 574.5,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "old-north-arabian-v0.4.1",
+ "task_id": "old-north-arabian.print.10A8A",
+ "alphabet": "old-north-arabian",
+ "variant": "print",
+ "char": "\ud802\ude8a",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.62,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2103
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

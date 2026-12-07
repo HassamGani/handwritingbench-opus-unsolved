@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud800\udf70",
+ "correct": 0,
+ "p_accept": 0.0019269256389468582,
+ "top5": [
+  [
+   "\ud800\udf70",
+   0.9943
+  ],
+  [
+   "\ud800\udf61",
+   0.0035
+  ],
+  [
+   "\ud800\udf6f",
+   0.0019
+  ],
+  [
+   "\ud800\udf57",
+   0.0001
+  ],
+  [
+   "\ud800\udf66",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 332.0,
+ "extent_px": 232.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "old-permic-v0.4.1",
+ "task_id": "old-permic.print.1036F",
+ "alphabet": "old-permic",
+ "variant": "print",
+ "char": "\ud800\udf6f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.5,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

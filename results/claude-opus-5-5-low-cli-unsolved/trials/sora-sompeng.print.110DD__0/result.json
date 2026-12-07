@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udcd2",
+ "correct": 0,
+ "p_accept": 0.0018276519585800255,
+ "top5": [
+  [
+   "\ud804\udcd2",
+   0.7904
+  ],
+  [
+   "\ud804\udce1",
+   0.1282
+  ],
+  [
+   "\ud804\udce3",
+   0.0581
+  ],
+  [
+   "\ud804\udcd4",
+   0.006
+  ],
+  [
+   "\ud804\udce2",
+   0.0052
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 713.7,
+ "extent_px": 236.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "sora-sompeng-v0.4.1",
+ "task_id": "sora-sompeng.print.110DD",
+ "alphabet": "sora-sompeng",
+ "variant": "print",
+ "char": "\ud804\udcdd",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.97,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2100
+  },
+  "cost_usd": null,
+  "wall_s": 4.9
+ }
+}

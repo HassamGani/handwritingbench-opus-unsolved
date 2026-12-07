@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1c60",
+ "correct": 0,
+ "p_accept": 0.006729416801213634,
+ "top5": [
+  [
+   "\u1c60",
+   0.7885
+  ],
+  [
+   "\u1c5c",
+   0.0992
+  ],
+  [
+   "\u1c5a",
+   0.0328
+  ],
+  [
+   "\u1c6f",
+   0.0207
+  ],
+  [
+   "\u1c5b",
+   0.0204
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 16,
+ "path_len_px": 660.0,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "olchiki-v0.4.1",
+ "task_id": "olchiki.print.1C77",
+ "alphabet": "olchiki",
+ "variant": "print",
+ "char": "\u1c77",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.92,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

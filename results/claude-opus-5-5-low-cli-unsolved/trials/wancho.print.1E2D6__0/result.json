@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud838\udedc",
+ "correct": 0,
+ "p_accept": 0.09967185790246573,
+ "top5": [
+  [
+   "\ud838\udedc",
+   0.6116
+  ],
+  [
+   "\ud838\uded1",
+   0.1523
+  ],
+  [
+   "\ud838\uded6",
+   0.0997
+  ],
+  [
+   "\ud838\uded0",
+   0.0269
+  ],
+  [
+   "\ud838\udeca",
+   0.0201
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 13,
+ "path_len_px": 617.7,
+ "extent_px": 250.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "wancho-v0.4.1",
+ "task_id": "wancho.print.1E2D6",
+ "alphabet": "wancho",
+ "variant": "print",
+ "char": "\ud838\uded6",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.39,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 5.3
+ }
+}

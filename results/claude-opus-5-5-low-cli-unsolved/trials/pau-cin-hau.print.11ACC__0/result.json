@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\udecc",
+ "correct": 1,
+ "p_accept": 0.9997201324310963,
+ "top5": [
+  [
+   "\ud806\udecc",
+   0.9997
+  ],
+  [
+   "\ud806\udec2",
+   0.0
+  ],
+  [
+   "\ud806\udecb",
+   0.0
+  ],
+  [
+   "\ud806\udef5",
+   0.0
+  ],
+  [
+   "\ud806\uded0",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 11,
+ "path_len_px": 453.2,
+ "extent_px": 234.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "pau-cin-hau-v0.4.1",
+ "task_id": "pau-cin-hau.print.11ACC",
+ "alphabet": "pau-cin-hau",
+ "variant": "print",
+ "char": "\ud806\udecc",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.59,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 3.5
+ }
+}

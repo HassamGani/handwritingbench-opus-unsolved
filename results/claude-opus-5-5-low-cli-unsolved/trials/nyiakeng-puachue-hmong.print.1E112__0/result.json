@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud838\udd01",
+ "correct": 0,
+ "p_accept": 0.0002786011974704695,
+ "top5": [
+  [
+   "\ud838\udd01",
+   0.4789
+  ],
+  [
+   "\ud838\udd21",
+   0.2708
+  ],
+  [
+   "\ud838\udd1c",
+   0.1294
+  ],
+  [
+   "\ud838\udd11",
+   0.0691
+  ],
+  [
+   "\ud838\udd13",
+   0.026
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.017
+ ],
+ "n_strokes": 3,
+ "n_points": 10,
+ "path_len_px": 603.5,
+ "extent_px": 239.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "nyiakeng-puachue-hmong-v0.4.1",
+ "task_id": "nyiakeng-puachue-hmong.print.1E112",
+ "alphabet": "nyiakeng-puachue-hmong",
+ "variant": "print",
+ "char": "\ud838\udd12",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.77,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2102
+  },
+  "cost_usd": null,
+  "wall_s": 5.7
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u05e6",
+ "correct": 1,
+ "p_accept": 0.9699478251339282,
+ "top5": [
+  [
+   "\u05e6",
+   0.9699
+  ],
+  [
+   "\u05db",
+   0.0044
+  ],
+  [
+   "\u05e9",
+   0.0033
+  ],
+  [
+   "\u05de",
+   0.003
+  ],
+  [
+   "\u05e1",
+   0.0027
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 13,
+ "path_len_px": 657.9,
+ "extent_px": 232.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "hebrew-v0.4.1",
+ "task_id": "hebrew.print.05E6",
+ "alphabet": "hebrew",
+ "variant": "print",
+ "char": "\u05e6",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.55,
+ "n_actions": 19,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

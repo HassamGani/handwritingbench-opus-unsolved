@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\uabc2",
+ "correct": 0,
+ "p_accept": 9.100154733692661e-05,
+ "top5": [
+  [
+   "\uabc2",
+   0.994
+  ],
+  [
+   "\uabd5",
+   0.0059
+  ],
+  [
+   "\uabd3",
+   0.0001
+  ],
+  [
+   "\uabd7",
+   0.0
+  ],
+  [
+   "\uabd8",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.012,
+  -0.158
+ ],
+ "n_strokes": 2,
+ "n_points": 19,
+ "path_len_px": 889.0,
+ "extent_px": 271.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "meetei-mayek-v0.4.1",
+ "task_id": "meetei-mayek.print.ABD3",
+ "alphabet": "meetei-mayek",
+ "variant": "print",
+ "char": "\uabd3",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.43,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.3
+ }
+}

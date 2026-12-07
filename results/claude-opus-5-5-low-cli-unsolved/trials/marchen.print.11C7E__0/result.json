@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud807\udc74",
+ "correct": 0,
+ "p_accept": 0.1349240823987102,
+ "top5": [
+  [
+   "\ud807\udc74",
+   0.3324
+  ],
+  [
+   "\ud807\udc84",
+   0.1878
+  ],
+  [
+   "\ud807\udc76",
+   0.1744
+  ],
+  [
+   "\ud807\udc7e",
+   0.1349
+  ],
+  [
+   "\ud807\udc7c",
+   0.0703
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 8,
+ "path_len_px": 1135.0,
+ "extent_px": 280.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "marchen-v0.4.1",
+ "task_id": "marchen.print.11C7E",
+ "alphabet": "marchen",
+ "variant": "print",
+ "char": "\ud807\udc7e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.24,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 5.2
+ }
+}

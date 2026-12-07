@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udc92",
+ "correct": 0,
+ "p_accept": 0.0007978535471552621,
+ "top5": [
+  [
+   "\ud802\udc92",
+   0.4228
+  ],
+  [
+   "\ud802\udc8f",
+   0.1696
+  ],
+  [
+   "\ud802\udc81",
+   0.1514
+  ],
+  [
+   "\ud802\udc8b",
+   0.1153
+  ],
+  [
+   "\ud802\udc83",
+   0.0614
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 14,
+ "path_len_px": 677.6,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "nabataean-v0.4.1",
+ "task_id": "nabataean.print.10893",
+ "alphabet": "nabataean",
+ "variant": "print",
+ "char": "\ud802\udc93",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.62,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 5.6
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\udc19",
+ "correct": 0,
+ "p_accept": 0.0001102612147137281,
+ "top5": [
+  [
+   "\ud806\udc19",
+   0.9881
+  ],
+  [
+   "\ud806\udc0f",
+   0.0064
+  ],
+  [
+   "\ud806\udc21",
+   0.0033
+  ],
+  [
+   "\ud806\udc2a",
+   0.001
+  ],
+  [
+   "\ud806\udc12",
+   0.0005
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 15,
+ "path_len_px": 805.0,
+ "extent_px": 250.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "dogra-v0.4.1",
+ "task_id": "dogra.print.11816",
+ "alphabet": "dogra",
+ "variant": "print",
+ "char": "\ud806\udc16",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.62,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

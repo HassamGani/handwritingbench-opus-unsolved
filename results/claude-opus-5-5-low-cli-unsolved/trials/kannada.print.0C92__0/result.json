@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0c93",
+ "correct": 0,
+ "p_accept": 0.0131318137964064,
+ "top5": [
+  [
+   "\u0c93",
+   0.2255
+  ],
+  [
+   "\u0ca3",
+   0.1351
+  ],
+  [
+   "\u0cb0",
+   0.1056
+  ],
+  [
+   "\u0cb9",
+   0.0807
+  ],
+  [
+   "\u0c97",
+   0.0652
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 19,
+ "path_len_px": 717.8,
+ "extent_px": 250.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kannada-v0.4.1",
+ "task_id": "kannada.print.0C92",
+ "alphabet": "kannada",
+ "variant": "print",
+ "char": "\u0c92",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.16,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2098
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udd5a",
+ "correct": 1,
+ "p_accept": 0.9692454562699666,
+ "top5": [
+  [
+   "\ud804\udd5a",
+   0.9692
+  ],
+  [
+   "\ud804\udd6b",
+   0.0229
+  ],
+  [
+   "\ud804\udd5b",
+   0.0064
+  ],
+  [
+   "\ud804\udd5c",
+   0.0006
+  ],
+  [
+   "\ud804\udd51",
+   0.0002
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 12,
+ "path_len_px": 701.4,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "mahajani-v0.4.1",
+ "task_id": "mahajani.print.1115A",
+ "alphabet": "mahajani",
+ "variant": "print",
+ "char": "\ud804\udd5a",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.74,
+ "n_actions": 20,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

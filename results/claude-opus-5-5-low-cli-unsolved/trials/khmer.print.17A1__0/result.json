@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u17a0",
+ "correct": 0,
+ "p_accept": 0.013637223458040136,
+ "top5": [
+  [
+   "\u17a0",
+   0.6618
+  ],
+  [
+   "\u1789",
+   0.2743
+  ],
+  [
+   "\u1783",
+   0.0184
+  ],
+  [
+   "\u17a1",
+   0.0136
+  ],
+  [
+   "\u178c",
+   0.0059
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.304
+ ],
+ "n_strokes": 2,
+ "n_points": 26,
+ "path_len_px": 1254.8,
+ "extent_px": 320.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "khmer-v0.4.1",
+ "task_id": "khmer.print.17A1",
+ "alphabet": "khmer",
+ "variant": "print",
+ "char": "\u17a1",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.34,
+ "n_actions": 32,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 6.3
+ }
+}

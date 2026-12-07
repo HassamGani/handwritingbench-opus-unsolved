@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\udc53",
+ "correct": 0,
+ "p_accept": 7.237845481944497e-05,
+ "top5": [
+  [
+   "\ud801\udc53",
+   0.998
+  ],
+  [
+   "\ud801\udc58",
+   0.0005
+  ],
+  [
+   "\ud801\udc54",
+   0.0004
+  ],
+  [
+   "\ud801\udc56",
+   0.0004
+  ],
+  [
+   "\ud801\udc50",
+   0.0003
+  ]
+ ],
+ "pos": [
+  1.529,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 522.9,
+ "extent_px": 360.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "shavian-v0.4.1",
+ "task_id": "shavian.print.10452",
+ "alphabet": "shavian",
+ "variant": "print",
+ "char": "\ud801\udc52",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.81,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 7.7
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u16c3",
+ "correct": 1,
+ "p_accept": 0.8625930598665053,
+ "top5": [
+  [
+   "\u16c3",
+   0.8626
+  ],
+  [
+   "\u16c8",
+   0.0449
+  ],
+  [
+   "\u16c7",
+   0.0177
+  ],
+  [
+   "\u16be",
+   0.0133
+  ],
+  [
+   "\u16a6",
+   0.0123
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 6,
+ "path_len_px": 353.8,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "runic-v0.4.1",
+ "task_id": "runic.elder-futhark.16C3",
+ "alphabet": "runic",
+ "variant": "elder-futhark",
+ "char": "\u16c3",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.82,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

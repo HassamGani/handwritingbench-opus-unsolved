@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u092a",
+ "correct": 0,
+ "p_accept": 2.933193964712463e-05,
+ "top5": [
+  [
+   "\u092a",
+   0.9981
+  ],
+  [
+   "\u0923",
+   0.0003
+  ],
+  [
+   "\u091c",
+   0.0002
+  ],
+  [
+   "\u092b",
+   0.0002
+  ],
+  [
+   "\u0937",
+   0.0001
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 13,
+ "path_len_px": 730.3,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "devanagari-v0.4.1",
+ "task_id": "devanagari.print.092E",
+ "alphabet": "devanagari",
+ "variant": "print",
+ "char": "\u092e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.97,
+ "n_actions": 22,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 31,
+   "cache_read_input_tokens": 4382,
+   "cache_creation_input_tokens": 4171
+  },
+  "cost_usd": null,
+  "wall_s": 7.9
+ }
+}

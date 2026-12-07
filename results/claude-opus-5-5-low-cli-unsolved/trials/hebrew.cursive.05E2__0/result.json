@@ -1,0 +1,61 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u05d8",
+ "correct": 0,
+ "p_accept": 0.00034267231239937246,
+ "top5": [
+  [
+   "\u05d8",
+   0.9784
+  ],
+  [
+   "\u05e9",
+   0.0055
+  ],
+  [
+   "\u05d0",
+   0.0034
+  ],
+  [
+   "\u05e1",
+   0.0018
+  ],
+  [
+   "\u05dc",
+   0.0017
+  ]
+ ],
+ "n_strokes": 1,
+ "n_points": 10,
+ "path_len_px": 428.2,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": null,
+ "retrace_frac": 0.0,
+ "scorer": "hebrew-cursive-v0.4.1",
+ "task_id": "hebrew.cursive.05E2",
+ "alphabet": "hebrew",
+ "variant": "cursive",
+ "char": "\u05e2",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.72,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2106
+  },
+  "cost_usd": null,
+  "wall_s": 7.6
+ }
+}

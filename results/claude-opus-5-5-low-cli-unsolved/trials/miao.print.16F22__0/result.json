@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud81b\udf22",
+ "correct": 1,
+ "p_accept": 0.7714987508189587,
+ "top5": [
+  [
+   "\ud81b\udf22",
+   0.7715
+  ],
+  [
+   "\ud81b\udf37",
+   0.1089
+  ],
+  [
+   "\ud81b\udf3b",
+   0.0456
+  ],
+  [
+   "\ud81b\udf0b",
+   0.0214
+  ],
+  [
+   "\ud81b\udf39",
+   0.0191
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 8,
+ "path_len_px": 451.7,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "miao-v0.4.1",
+ "task_id": "miao.print.16F22",
+ "alphabet": "miao",
+ "variant": "print",
+ "char": "\ud81b\udf22",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.85,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

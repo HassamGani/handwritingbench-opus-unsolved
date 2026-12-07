@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\udc06",
+ "correct": 0,
+ "p_accept": 0.11813199892398635,
+ "top5": [
+  [
+   "\ud801\udc06",
+   0.1434
+  ],
+  [
+   "\ud801\udc21",
+   0.1181
+  ],
+  [
+   "\ud801\udc24",
+   0.0993
+  ],
+  [
+   "\ud801\udc0b",
+   0.0766
+  ],
+  [
+   "\ud801\udc0c",
+   0.0696
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 9,
+ "path_len_px": 359.1,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "deseret-v0.4.1",
+ "task_id": "deseret.print.10421",
+ "alphabet": "deseret",
+ "variant": "print",
+ "char": "\ud801\udc21",
+ "case": "upper",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.63,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2104
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

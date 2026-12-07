@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\uddc6",
+ "correct": 0,
+ "p_accept": 0.02661329950377148,
+ "top5": [
+  [
+   "\ud806\uddc6",
+   0.9193
+  ],
+  [
+   "\ud806\udda0",
+   0.0454
+  ],
+  [
+   "\ud806\udda6",
+   0.0266
+  ],
+  [
+   "\ud806\udda1",
+   0.0029
+  ],
+  [
+   "\ud806\uddc5",
+   0.0012
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 4,
+ "n_points": 16,
+ "path_len_px": 1007.7,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "nandinagari-v0.4.1",
+ "task_id": "nandinagari.print.119A6",
+ "alphabet": "nandinagari",
+ "variant": "print",
+ "char": "\ud806\udda6",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.43,
+ "n_actions": 26,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 6.3
+ }
+}

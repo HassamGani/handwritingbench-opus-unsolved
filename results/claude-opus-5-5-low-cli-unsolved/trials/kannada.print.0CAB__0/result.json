@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0cad",
+ "correct": 0,
+ "p_accept": 0.002617730489953565,
+ "top5": [
+  [
+   "\u0cad",
+   0.8828
+  ],
+  [
+   "\u0ca7",
+   0.0686
+  ],
+  [
+   "\u0c9b",
+   0.0225
+  ],
+  [
+   "\u0c9d",
+   0.0121
+  ],
+  [
+   "\u0ca2",
+   0.0065
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.471
+ ],
+ "n_strokes": 2,
+ "n_points": 18,
+ "path_len_px": 909.7,
+ "extent_px": 345.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 4,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kannada-v0.4.1",
+ "task_id": "kannada.print.0CAB",
+ "alphabet": "kannada",
+ "variant": "print",
+ "char": "\u0cab",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.63,
+ "n_actions": 24,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2089
+  },
+  "cost_usd": null,
+  "wall_s": 6.6
+ }
+}

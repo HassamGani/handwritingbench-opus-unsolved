@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u2c1b",
+ "correct": 1,
+ "p_accept": 0.38148547992597415,
+ "top5": [
+  [
+   "\u2c1b",
+   0.3815
+  ],
+  [
+   "\u2c10",
+   0.1456
+  ],
+  [
+   "\u2c01",
+   0.1018
+  ],
+  [
+   "\u2c09",
+   0.0722
+  ],
+  [
+   "\u2c0d",
+   0.019
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 13,
+ "path_len_px": 722.6,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "glagolitic-v0.4.1",
+ "task_id": "glagolitic.print.2C1B",
+ "alphabet": "glagolitic",
+ "variant": "print",
+ "char": "\u2c1b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.34,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2102
+  },
+  "cost_usd": null,
+  "wall_s": 6.3
+ }
+}

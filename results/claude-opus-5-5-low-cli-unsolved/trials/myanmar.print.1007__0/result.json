@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1005",
+ "correct": 0,
+ "p_accept": 0.012059783055144322,
+ "top5": [
+  [
+   "\u1005",
+   0.3076
+  ],
+  [
+   "\u1015",
+   0.2775
+  ],
+  [
+   "\u101d",
+   0.259
+  ],
+  [
+   "\u1017",
+   0.0565
+  ],
+  [
+   "\u1016",
+   0.0186
+  ]
+ ],
+ "pos": [
+  1.011,
+  -0.022
+ ],
+ "n_strokes": 1,
+ "n_points": 22,
+ "path_len_px": 868.8,
+ "extent_px": 238.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "myanmar-v0.4.1",
+ "task_id": "myanmar.print.1007",
+ "alphabet": "myanmar",
+ "variant": "print",
+ "char": "\u1007",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.88,
+ "n_actions": 26,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 5.8
+ }
+}

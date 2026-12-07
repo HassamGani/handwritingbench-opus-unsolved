@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud806\ude72",
+ "correct": 0,
+ "p_accept": 3.897874369606254e-18,
+ "top5": [
+  [
+   "\ud806\ude72",
+   0.7753
+  ],
+  [
+   "\ud806\ude68",
+   0.0642
+  ],
+  [
+   "\ud806\ude7e",
+   0.0352
+  ],
+  [
+   "\ud806\ude6d",
+   0.0316
+  ],
+  [
+   "\ud806\ude75",
+   0.0314
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 435.7,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "soyombo-v0.4.1",
+ "task_id": "soyombo.print.11A86",
+ "alphabet": "soyombo",
+ "variant": "print",
+ "char": "\ud806\ude86",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.14,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2103
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud83a\udd25",
+ "correct": 0,
+ "p_accept": 0.04982313738503982,
+ "top5": [
+  [
+   "\ud83a\udd25",
+   0.2404
+  ],
+  [
+   "\ud83a\udd2c",
+   0.1016
+  ],
+  [
+   "\ud83a\udd24",
+   0.0756
+  ],
+  [
+   "\ud83a\udd35",
+   0.0498
+  ],
+  [
+   "\ud83a\udd38",
+   0.0498
+  ]
+ ],
+ "pos": [
+  0.779,
+  -0.013
+ ],
+ "n_strokes": 1,
+ "n_points": 9,
+ "path_len_px": 435.0,
+ "extent_px": 180.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "adlam-v0.4.1",
+ "task_id": "adlam.print.1E938",
+ "alphabet": "adlam",
+ "variant": "print",
+ "char": "\ud83a\udd38",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.26,
+ "n_actions": 13,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2107
+  },
+  "cost_usd": null,
+  "wall_s": 4.2
+ }
+}

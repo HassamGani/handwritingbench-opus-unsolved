@@ -1,0 +1,156 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+ok nko.print.07CF           trial 0  pred=ߏ  p=0.96
+-- nko.print.07D0           trial 0  pred=ߟ  p=0.01
+-- nko.print.07D1           trial 0  pred=ߍ  p=0.00
+-- nko.print.07D4           trial 0  pred=ߧ  p=0.39
+-- nko.print.07D7           trial 0  pred=ߧ  p=0.00
+-- nko.print.07D9           trial 0  pred=ߓ  p=0.00
+-- nko.print.07DA           trial 0  pred=ߧ  p=0.14
+-- nko.print.07DB           trial 0  pred=ߏ  p=0.01
+-- nko.print.07DD           trial 0  pred=ߐ  p=0.04
+-- nko.print.07DE           trial 0  pred=ߣ  p=0.00
+-- nko.print.07DF           trial 0  pred=ߒ  p=0.12
+-- nko.print.07E2           trial 0  pred=ߟ  p=0.00
+-- nko.print.07E3           trial 0  pred=ߤ  p=0.01
+-- nko.print.07E4           trial 0  pred=ߣ  p=0.00
+-- nko.print.07E7           trial 0  pred=ߟ  p=0.00
+-- nko.print.07E8           trial 0  pred=ߚ  p=0.00
+-- nko.print.07E9           trial 0  pred=ߪ  p=0.01
+-- nko.print.07EA           trial 0  pred=ߎ  p=0.08
+ok carian.print.102A8       trial 0  pred=𐊨  p=1.00
+ok carian.print.102AC       trial 0  pred=𐊬  p=0.57
+-- carian.print.102AD       trial 0  pred=𐊽  p=0.17
+-- carian.print.102B5       trial 0  pred=𐊴  p=0.00
+ok carian.print.102B6       trial 0  pred=𐊶  p=0.93
+ok carian.print.102B9       trial 0  pred=𐊹  p=0.82
+ok carian.print.102BB       trial 0  pred=𐊻  p=0.44
+ok carian.print.102C1       trial 0  pred=𐋁  p=1.00
+ok carian.print.102C2       trial 0  pred=𐋂  p=0.97
+-- carian.print.102C4       trial 0  pred=𐊴  p=0.00
+-- carian.print.102C8       trial 0  pred=𐊵  p=0.10
+ok carian.print.102C9       trial 0  pred=𐋉  p=0.78
+node:events:505
+    throw er; // Unhandled 'error' event
+    ^
+
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:138:10)
+    at writeGeneric (node:internal/stream_base_commons:126:10)
+    at Socket._writeGeneric (node:net:1324:11)
+    at Socket._write (node:net:1336:8)
+    at writeOrBuffer (node:internal/streams/writable:574:12)
+    at _write (node:internal/streams/writable:503:10)
+    at Writable.write (node:internal/streams/writable:512:10)
+    at PipeTransport.send (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:36134:25)
+    at dispatcherConnection.onmessage (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:72062:59)
+    at DispatcherConnection.sendEvent (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:20047:14)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.22.1
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+-- carian.print.102CB       trial 0  pred=𐋀  p=0.03
+-- carian.print.102CE       trial 0  pred=𐊣  p=0.00
+-- avestan.print.10B02      trial 0  pred=𐬣  p=0.00
+-- avestan.print.10B03      trial 0  pred=𐬙  p=0.00
+ok avestan.print.10B04      trial 0  pred=𐬄  p=0.99
+-- avestan.print.10B05      trial 0  pred=𐬐  p=0.01
+-- avestan.print.10B06      trial 0  pred=𐬙  p=0.00
+ok avestan.print.10B07      trial 0  pred=𐬇  p=0.60
+-- avestan.print.10B09      trial 0  pred=𐬞  p=0.00
+-- avestan.print.10B0D      trial 0  pred=𐬌  p=0.00
+-- avestan.print.10B0F      trial 0  pred=𐬒  p=0.00
+ok avestan.print.10B10      trial 0  pred=𐬐  p=1.00
+-- avestan.print.10B11      trial 0  pred=𐬯  p=0.00
+-- avestan.print.10B13      trial 0  pred=𐬲  p=0.00
+-- avestan.print.10B14      trial 0  pred=𐬞  p=0.00
+-- avestan.print.10B16      trial 0  pred=𐬕  p=0.00
+ok avestan.print.10B17      trial 0  pred=𐬗  p=1.00
+-- avestan.print.10B18      trial 0  pred=𐬐  p=0.00
+-- avestan.print.10B1A      trial 0  pred=𐬙  p=0.00
+-- avestan.print.10B1B      trial 0  pred=𐬊  p=0.00
+-- avestan.print.10B1C      trial 0  pred=𐬖  p=0.00
+-- avestan.print.10B1D      trial 0  pred=𐬊  p=0.00
+-- avestan.print.10B1E      trial 0  pred=𐬙  p=0.00
+-- avestan.print.10B1F      trial 0  pred=𐬞  p=0.00
+-- avestan.print.10B20      trial 0  pred=𐬌  p=0.00
+-- avestan.print.10B21      trial 0  pred=𐬲  p=0.00
+-- avestan.print.10B22      trial 0  pred=𐬤  p=0.00
+-- avestan.print.10B23      trial 0  pred=𐬐  p=0.01
+ok avestan.print.10B24      trial 0  pred=𐬤  p=0.66
+-- avestan.print.10B26      trial 0  pred=𐬊  p=0.00
+-- avestan.print.10B27      trial 0  pred=𐬴  p=0.04
+-- avestan.print.10B28      trial 0  pred=𐬊  p=0.00
+-- avestan.print.10B29      trial 0  pred=𐬐  p=0.00
+-- avestan.print.10B2B      trial 0  pred=𐬞  p=0.00
+-- avestan.print.10B2C      trial 0  pred=𐬗  p=0.00
+-- avestan.print.10B2D      trial 0  pred=𐬎  p=0.00
+-- avestan.print.10B2E      trial 0  pred=𐬢  p=0.00
+-- avestan.print.10B30      trial 0  pred=𐬐  p=0.00
+-- avestan.print.10B31      trial 0  pred=𐬀  p=0.00
+-- avestan.print.10B32      trial 0  pred=𐬒  p=0.00
+-- avestan.print.10B33      trial 0  pred=𐬒  p=0.00
+-- avestan.print.10B34      trial 0  pred=𐬵  p=0.06
+-- kaithi.print.11083       trial 0  pred=𑂖  p=0.00
+-- kaithi.print.11084       trial 0  pred=𑂮  p=0.05
+-- kaithi.print.11085       trial 0  pred=𑂇  p=0.00
+ok kaithi.print.11086       trial 0  pred=𑂆  p=0.99
+ok kaithi.print.11088       trial 0  pred=𑂈  p=1.00
+-- kaithi.print.11089       trial 0  pred=𑂞  p=0.00
+-- kaithi.print.1108A       trial 0  pred=𑂦  p=0.10
+ok kaithi.print.1108B       trial 0  pred=𑂋  p=0.56
+-- kaithi.print.1108C       trial 0  pred=𑂖  p=0.02
+ok kaithi.print.1108D       trial 0  pred=𑂍  p=1.00
+ok kaithi.print.1108E       trial 0  pred=𑂎  p=1.00
+-- kaithi.print.1108F       trial 0  pred=𑂦  p=0.16
+-- kaithi.print.11090       trial 0  pred=𑂪  p=0.00
+-- kaithi.print.11092       trial 0  pred=𑂣  p=0.00
+-- kaithi.print.11094       trial 0  pred=𑂮  p=0.00
+-- kaithi.print.11095       trial 0  pred=𑂢  p=0.00
+-- kaithi.print.11096       trial 0  pred=𑂦  p=0.00
+-- kaithi.print.11099       trial 0  pred=𑂇  p=0.00
+-- kaithi.print.1109A       trial 0  pred=𑂫  p=0.32
+-- kaithi.print.110A0       trial 0  pred=𑂇  p=0.00
+-- kaithi.print.110A1       trial 0  pred=𑂟  p=0.00
+-- kaithi.print.110A2       trial 0  pred=𑂣  p=0.00
+ok kaithi.print.110A3       trial 0  pred=𑂣  p=1.00
+-- kaithi.print.110A4       trial 0  pred=𑂍  p=0.00
+-- kaithi.print.110A7       trial 0  pred=𑂣  p=0.00
+-- kaithi.print.110A8       trial 0  pred=𑂣  p=0.00
+-- kaithi.print.110AB       trial 0  pred=𑂥  p=0.00
+-- kaithi.print.110AC       trial 0  pred=𑂓  p=0.00
+ok kaithi.print.110AD       trial 0  pred=𑂭  p=0.82
+-- kaithi.print.110AE       trial 0  pred=𑂖  p=0.00
+ok kaithi.print.110AF       trial 0  pred=𑂯  p=0.65
+-- marchen.print.11C72      trial 0  pred=𑱽  p=0.00
+-- marchen.print.11C73      trial 0  pred=𑲃  p=0.00
+-- marchen.print.11C74      trial 0  pred=𑲎  p=0.00
+-- marchen.print.11C75      trial 0  pred=𑲄  p=0.02
+-- marchen.print.11C77      trial 0  pred=𑱶  p=0.00
+-- marchen.print.11C78      trial 0  pred=𑲃  p=0.11
+-- marchen.print.11C79      trial 0  pred=𑲃  p=0.00
+-- marchen.print.11C7A      trial 0  pred=𑲈  p=0.00
+-- marchen.print.11C7D      trial 0  pred=𑱻  p=0.00
+-- marchen.print.11C7E      trial 0  pred=𑱴  p=0.13
+ok marchen.print.11C7F      trial 0  pred=𑱿  p=0.98
+-- marchen.print.11C81      trial 0  pred=𑱶  p=0.00
+-- marchen.print.11C82      trial 0  pred=𑲀  p=0.00
+-- marchen.print.11C83      trial 0  pred=𑱶  p=0.00
+-- marchen.print.11C85      trial 0  pred=𑲀  p=0.00
+-- marchen.print.11C86      trial 0  pred=𑲉  p=0.00
+-- marchen.print.11C87      trial 0  pred=𑲉  p=0.00
+-- marchen.print.11C88      trial 0  pred=𑱸  p=0.00
+-- marchen.print.11C89      trial 0  pred=𑱾  p=0.00
+-- marchen.print.11C8B      trial 0  pred=𑱻  p=0.00
+-- marchen.print.11C8C      trial 0  pred=𑲀  p=0.00
+-- marchen.print.11C8D      trial 0  pred=𑲏  p=0.21
+-- marchen.print.11C8E      trial 0  pred=𑲁  p=0.00
+
+accuracy 0.183 ± 0.035  p_accept 0.175  invalid 0.00  -> runs/claude-opus-5-5-low-cli-unsolved/w09
+continuity 0.901  stroke ratio 0.903  retraced 0.003  (23 correct letters, not graded)

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\ude86",
+ "correct": 1,
+ "p_accept": 0.4685617085708092,
+ "top5": [
+  [
+   "\ud804\ude86",
+   0.4686
+  ],
+  [
+   "\ud804\ude9c",
+   0.2582
+  ],
+  [
+   "\ud804\udea5",
+   0.0783
+  ],
+  [
+   "\ud804\udea0",
+   0.0675
+  ],
+  [
+   "\ud804\ude8c",
+   0.0269
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 613.6,
+ "extent_px": 232.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "multani-v0.4.1",
+ "task_id": "multani.print.11286",
+ "alphabet": "multani",
+ "variant": "print",
+ "char": "\ud804\ude86",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.44,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2091
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

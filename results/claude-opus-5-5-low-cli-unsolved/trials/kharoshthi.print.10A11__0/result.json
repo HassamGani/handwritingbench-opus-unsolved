@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\ude31",
+ "correct": 0,
+ "p_accept": 0.00015728955090245594,
+ "top5": [
+  [
+   "\ud802\ude31",
+   0.8703
+  ],
+  [
+   "\ud802\ude2f",
+   0.0746
+  ],
+  [
+   "\ud802\ude21",
+   0.0301
+  ],
+  [
+   "\ud802\ude2e",
+   0.0052
+  ],
+  [
+   "\ud802\ude26",
+   0.0049
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.054
+ ],
+ "n_strokes": 1,
+ "n_points": 11,
+ "path_len_px": 442.4,
+ "extent_px": 244.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kharoshthi-v0.4.1",
+ "task_id": "kharoshthi.print.10A11",
+ "alphabet": "kharoshthi",
+ "variant": "print",
+ "char": "\ud802\ude11",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.57,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

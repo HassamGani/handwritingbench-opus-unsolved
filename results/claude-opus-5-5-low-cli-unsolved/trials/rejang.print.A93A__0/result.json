@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ua935",
+ "correct": 0,
+ "p_accept": 2.833190285974688e-07,
+ "top5": [
+  [
+   "\ua935",
+   0.9918
+  ],
+  [
+   "\ua944",
+   0.0082
+  ],
+  [
+   "\ua93a",
+   0.0
+  ],
+  [
+   "\ua93c",
+   0.0
+  ],
+  [
+   "\ua933",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 7,
+ "path_len_px": 1186.8,
+ "extent_px": 430.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 5,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "rejang-v0.4.1",
+ "task_id": "rejang.print.A93A",
+ "alphabet": "rejang",
+ "variant": "print",
+ "char": "\ua93a",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.42,
+ "n_actions": 11,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 3.3
+ }
+}

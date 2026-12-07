@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\udd9e",
+ "correct": 0,
+ "p_accept": 0.00017215143720181284,
+ "top5": [
+  [
+   "\ud805\udd9e",
+   0.8167
+  ],
+  [
+   "\ud805\udd8e",
+   0.0849
+  ],
+  [
+   "\ud805\uddae",
+   0.0289
+  ],
+  [
+   "\ud805\udda4",
+   0.0237
+  ],
+  [
+   "\ud805\udd93",
+   0.0063
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.221
+ ],
+ "n_strokes": 2,
+ "n_points": 17,
+ "path_len_px": 663.5,
+ "extent_px": 288.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 4,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "siddham-v0.4.1",
+ "task_id": "siddham.print.1159B",
+ "alphabet": "siddham",
+ "variant": "print",
+ "char": "\ud805\udd9b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.54,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 5.5
+ }
+}

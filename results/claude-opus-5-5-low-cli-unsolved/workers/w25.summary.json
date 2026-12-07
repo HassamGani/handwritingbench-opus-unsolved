@@ -1,0 +1,170 @@
+{
+ "agent": "claude_cli",
+ "agent_config": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "thinking": "host default",
+  "host": "2.1.337 (Claude Code)",
+  "tools": "mcp",
+  "max_turns": 40,
+  "max_actions": 800
+ },
+ "bench_version": "0.4.2",
+ "harness_version": "0.4.2",
+ "scorer": [
+  "gunjala-gondi-v0.4.1",
+  "limbu-v0.4.1",
+  "lycian-v0.4.1",
+  "new-tai-lue-v0.4.1",
+  "newa-v0.4.1",
+  "ogham-v0.4.1",
+  "sharada-v0.4.1",
+  "thaana-v0.4.1",
+  "wancho-v0.4.1"
+ ],
+ "date": "2026-12-06T14:57:10+00:00",
+ "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+ "env": "browser",
+ "condition": "standard",
+ "split": "custom",
+ "n_trials": 32,
+ "n_tasks": 32,
+ "accuracy": 0.15625,
+ "accuracy_se": 0.06521328221627366,
+ "p_accept": 0.147320011014763,
+ "p_accept_se": 0.04867584482612106,
+ "log_p_accept": -4.77846054371683,
+ "log_p_accept_se": 0.5406712473517297,
+ "log_floor": 0.0001,
+ "brier": 0.8005126375714989,
+ "brier_se": 0.05839197222901256,
+ "invalid_rate": 0.0,
+ "done_rate": 1.0,
+ "per_task_accuracy": {
+  "thaana.print.0782": 0.0,
+  "thaana.print.078A": 0.0,
+  "thaana.print.0791": 0.0,
+  "ogham.print.1681": 1.0,
+  "ogham.print.168A": 0.0,
+  "new-tai-lue.print.19A7": 0.0,
+  "limbu.print.1902": 0.0,
+  "limbu.print.190D": 0.0,
+  "limbu.print.1917": 0.0,
+  "wancho.print.1E2C3": 0.0,
+  "wancho.print.1E2CF": 0.0,
+  "wancho.print.1E2D7": 0.0,
+  "wancho.print.1E2E3": 0.0,
+  "lycian.print.10283": 1.0,
+  "gunjala-gondi.print.11D61": 0.0,
+  "gunjala-gondi.print.11D6C": 0.0,
+  "gunjala-gondi.print.11D73": 0.0,
+  "gunjala-gondi.print.11D79": 0.0,
+  "gunjala-gondi.print.11D81": 0.0,
+  "gunjala-gondi.print.11D87": 1.0,
+  "sharada.print.11184": 0.0,
+  "sharada.print.1118E": 0.0,
+  "sharada.print.11195": 0.0,
+  "sharada.print.1119D": 0.0,
+  "sharada.print.111A4": 0.0,
+  "sharada.print.111AF": 1.0,
+  "newa.print.11405": 0.0,
+  "newa.print.1140E": 1.0,
+  "newa.print.11417": 0.0,
+  "newa.print.11421": 0.0,
+  "newa.print.1142A": 0.0,
+  "newa.print.11433": 0.0
+ },
+ "per_variant": {
+  "gunjala-gondi.print": {
+   "accuracy": 0.16666666666666666,
+   "accuracy_se": 0.16666666666666666,
+   "n_trials": 6
+  },
+  "limbu.print": {
+   "accuracy": 0.0,
+   "accuracy_se": 0.0,
+   "n_trials": 3
+  },
+  "lycian.print": {
+   "accuracy": 1.0,
+   "accuracy_se": NaN,
+   "n_trials": 1
+  },
+  "new-tai-lue.print": {
+   "accuracy": 0.0,
+   "accuracy_se": NaN,
+   "n_trials": 1
+  },
+  "newa.print": {
+   "accuracy": 0.16666666666666666,
+   "accuracy_se": 0.16666666666666666,
+   "n_trials": 6
+  },
+  "ogham.print": {
+   "accuracy": 0.5,
+   "accuracy_se": 0.5,
+   "n_trials": 2
+  },
+  "sharada.print": {
+   "accuracy": 0.16666666666666666,
+   "accuracy_se": 0.16666666666666666,
+   "n_trials": 6
+  },
+  "thaana.print": {
+   "accuracy": 0.0,
+   "accuracy_se": 0.0,
+   "n_trials": 3
+  },
+  "wancho.print": {
+   "accuracy": 0.0,
+   "accuracy_se": 0.0,
+   "n_trials": 4
+  }
+ },
+ "continuity": {
+  "graded": false,
+  "n_letters": 5,
+  "n_alphabets": 5,
+  "continuity": 0.7666000000000001,
+  "stroke_ratio": 0.7666000000000001,
+  "retrace_frac": 0.0,
+  "excess_strokes": 0.8,
+  "per_alphabet": {
+   "gunjala-gondi": {
+    "continuity": 0.333,
+    "stroke_ratio": 0.333,
+    "retrace_frac": 0.0,
+    "excess_strokes": 2.0,
+    "n_letters": 1
+   },
+   "lycian": {
+    "continuity": 1.0,
+    "stroke_ratio": 1.0,
+    "retrace_frac": 0.0,
+    "excess_strokes": 0.0,
+    "n_letters": 1
+   },
+   "newa": {
+    "continuity": 0.75,
+    "stroke_ratio": 0.75,
+    "retrace_frac": 0.0,
+    "excess_strokes": 1.0,
+    "n_letters": 1
+   },
+   "ogham": {
+    "continuity": 1.0,
+    "stroke_ratio": 1.0,
+    "retrace_frac": 0.0,
+    "excess_strokes": 0.0,
+    "n_letters": 1
+   },
+   "sharada": {
+    "continuity": 0.75,
+    "stroke_ratio": 0.75,
+    "retrace_frac": 0.0,
+    "excess_strokes": 1.0,
+    "n_letters": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0845",
+ "correct": 0,
+ "p_accept": 3.655163068740277e-07,
+ "top5": [
+  [
+   "\u0845",
+   0.9625
+  ],
+  [
+   "\u084e",
+   0.0215
+  ],
+  [
+   "\u0849",
+   0.007
+  ],
+  [
+   "\u0856",
+   0.0042
+  ],
+  [
+   "\u0840",
+   0.0023
+  ]
+ ],
+ "pos": [
+  0.904,
+  -0.031
+ ],
+ "n_strokes": 1,
+ "n_points": 11,
+ "path_len_px": 376.8,
+ "extent_px": 155.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "mandaic-v0.4.1",
+ "task_id": "mandaic.print.084F",
+ "alphabet": "mandaic",
+ "variant": "print",
+ "char": "\u084f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.75,
+ "n_actions": 15,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

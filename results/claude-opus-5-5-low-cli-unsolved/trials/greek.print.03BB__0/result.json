@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u03bb",
+ "correct": 1,
+ "p_accept": 0.9903573101935068,
+ "top5": [
+  [
+   "\u03bb",
+   0.9904
+  ],
+  [
+   "\u039b",
+   0.0015
+  ],
+  [
+   "\u03a7",
+   0.001
+  ],
+  [
+   "\u03a0",
+   0.0005
+  ],
+  [
+   "\u0392",
+   0.0005
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 410.2,
+ "extent_px": 234.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "greek-v0.4.1",
+ "task_id": "greek.print.03BB",
+ "alphabet": "greek",
+ "variant": "print",
+ "char": "\u03bb",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.73,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 3.5
+ }
+}

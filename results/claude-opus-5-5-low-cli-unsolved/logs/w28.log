@@ -1,0 +1,35 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+-- thaana.print.0786        trial 0  pred=ގ  p=0.07
+-- thaana.print.078D        trial 0  pred=ފ  p=0.00
+-- thaana.print.0794        trial 0  pred=ގ  p=0.00
+-- ogham.print.1687         trial 0  pred=ᚍ  p=0.00
+-- ogham.print.1692         trial 0  pred=ᚍ  p=0.10
+-- new-tai-lue.print.19AA   trial 0  pred=ᦏ  p=0.00
+-- limbu.print.1905         trial 0  pred=ᤝ  p=0.00
+-- limbu.print.1914         trial 0  pred=ᤎ  p=0.00
+-- limbu.print.191E         trial 0  pred=ᤎ  p=0.00
+-- wancho.print.1E2CC       trial 0  pred=𞋜  p=0.04
+-- wancho.print.1E2D3       trial 0  pred=𞋨  p=0.00
+-- wancho.print.1E2DD       trial 0  pred=𞋇  p=0.00
+-- wancho.print.1E2E9       trial 0  pred=𞋢  p=0.00
+-- lycian.print.10298       trial 0  pred=𐊄  p=0.01
+-- gunjala-gondi.print.11D68 trial 0  pred=𑵠  p=0.00
+-- gunjala-gondi.print.11D70 trial 0  pred=𑵵  p=0.01
+ok gunjala-gondi.print.11D76 trial 0  pred=𑵶  p=0.68
+ok gunjala-gondi.print.11D7D trial 0  pred=𑵽  p=0.99
+-- gunjala-gondi.print.11D84 trial 0  pred=𑵿  p=0.00
+-- sharada.print.1118A      trial 0  pred=𑆨  p=0.00
+-- sharada.print.11192      trial 0  pred=𑆡  p=0.00
+ok sharada.print.11199      trial 0  pred=𑆙  p=1.00
+ok sharada.print.111A0      trial 0  pred=𑆠  p=1.00
+ok sharada.print.111AA      trial 0  pred=𑆪  p=1.00
+-- sharada.print.111B2      trial 0  pred=𑆙  p=0.00
+-- newa.print.11400         trial 0  pred=𑐳  p=0.00
+-- newa.print.1140B         trial 0  pred=𑐍  p=0.00
+-- newa.print.11413         trial 0  pred=𑐝  p=0.15
+ok newa.print.1141D         trial 0  pred=𑐝  p=0.37
+-- newa.print.11426         trial 0  pred=𑐭  p=0.00
+-- newa.print.1142E         trial 0  pred=𑐪  p=0.00
+
+accuracy 0.194 ± 0.072  p_accept 0.175  invalid 0.00  -> runs/claude-opus-5-5-low-cli-unsolved/w28
+continuity 0.620  stroke ratio 0.620  retraced 0.000  (6 correct letters, not graded)

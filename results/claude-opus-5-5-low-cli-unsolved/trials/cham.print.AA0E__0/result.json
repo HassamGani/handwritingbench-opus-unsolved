@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\uaa04",
+ "correct": 0,
+ "p_accept": 3.5392877367724434e-09,
+ "top5": [
+  [
+   "\uaa04",
+   0.4448
+  ],
+  [
+   "\uaa18",
+   0.3168
+  ],
+  [
+   "\uaa25",
+   0.0855
+  ],
+  [
+   "\uaa16",
+   0.0715
+  ],
+  [
+   "\uaa20",
+   0.041
+  ]
+ ],
+ "pos": [
+  0.995,
+  -0.444
+ ],
+ "n_strokes": 1,
+ "n_points": 19,
+ "path_len_px": 1005.1,
+ "extent_px": 295.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "cham-v0.4.1",
+ "task_id": "cham.print.AA0E",
+ "alphabet": "cham",
+ "variant": "print",
+ "char": "\uaa0e",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.42,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

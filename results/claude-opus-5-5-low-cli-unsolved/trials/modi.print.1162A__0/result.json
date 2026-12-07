@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\ude2e",
+ "correct": 0,
+ "p_accept": 0.001245525258783326,
+ "top5": [
+  [
+   "\ud805\ude2e",
+   0.9475
+  ],
+  [
+   "\ud805\ude22",
+   0.0299
+  ],
+  [
+   "\ud805\ude2d",
+   0.0118
+  ],
+  [
+   "\ud805\ude1f",
+   0.002
+  ],
+  [
+   "\ud805\ude28",
+   0.0018
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 886.4,
+ "extent_px": 280.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "modi-v0.4.1",
+ "task_id": "modi.print.1162A",
+ "alphabet": "modi",
+ "variant": "print",
+ "char": "\ud805\ude2a",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.15,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

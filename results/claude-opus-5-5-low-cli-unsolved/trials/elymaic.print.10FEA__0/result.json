@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udfea",
+ "correct": 1,
+ "p_accept": 0.9918475014485985,
+ "top5": [
+  [
+   "\ud803\udfea",
+   0.9918
+  ],
+  [
+   "\ud803\udfe3",
+   0.0082
+  ],
+  [
+   "\ud803\udfee",
+   0.0
+  ],
+  [
+   "\ud803\udff2",
+   0.0
+  ],
+  [
+   "\ud803\udff1",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.512
+ ],
+ "n_strokes": 2,
+ "n_points": 12,
+ "path_len_px": 578.6,
+ "extent_px": 355.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "elymaic-v0.4.1",
+ "task_id": "elymaic.print.10FEA",
+ "alphabet": "elymaic",
+ "variant": "print",
+ "char": "\ud803\udfea",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.66,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 6.6
+ }
+}

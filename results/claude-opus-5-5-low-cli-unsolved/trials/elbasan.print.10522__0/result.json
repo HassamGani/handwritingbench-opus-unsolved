@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\udd0a",
+ "correct": 0,
+ "p_accept": 1.91862728920513e-06,
+ "top5": [
+  [
+   "\ud801\udd0a",
+   0.3559
+  ],
+  [
+   "\ud801\udd16",
+   0.2143
+  ],
+  [
+   "\ud801\udd15",
+   0.0996
+  ],
+  [
+   "\ud801\udd07",
+   0.0886
+  ],
+  [
+   "\ud801\udd06",
+   0.0465
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 428.5,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "elbasan-v0.4.1",
+ "task_id": "elbasan.print.10522",
+ "alphabet": "elbasan",
+ "variant": "print",
+ "char": "\ud801\udd22",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.73,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2094
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

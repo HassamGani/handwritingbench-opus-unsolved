@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udd30",
+ "correct": 0,
+ "p_accept": 0.03320516637550931,
+ "top5": [
+  [
+   "\ud802\udd30",
+   0.9491
+  ],
+  [
+   "\ud802\udd2d",
+   0.0332
+  ],
+  [
+   "\ud802\udd2b",
+   0.0068
+  ],
+  [
+   "\ud802\udd2f",
+   0.0022
+  ],
+  [
+   "\ud802\udd21",
+   0.0016
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 6,
+ "path_len_px": 423.1,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "lydian-v0.4.1",
+ "task_id": "lydian.print.1092D",
+ "alphabet": "lydian",
+ "variant": "print",
+ "char": "\ud802\udd2d",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.52,
+ "n_actions": 10,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2098
+  },
+  "cost_usd": null,
+  "wall_s": 4.5
+ }
+}

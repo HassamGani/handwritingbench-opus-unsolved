@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u315f",
+ "correct": 1,
+ "p_accept": 0.980568532493771,
+ "top5": [
+  [
+   "\u315f",
+   0.9806
+  ],
+  [
+   "\u3132",
+   0.0062
+  ],
+  [
+   "\u315c",
+   0.001
+  ],
+  [
+   "\u3142",
+   0.001
+  ],
+  [
+   "\u3160",
+   0.001
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.013
+ ],
+ "n_strokes": 3,
+ "n_points": 10,
+ "path_len_px": 657.1,
+ "extent_px": 361.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "hangul-v0.4.1",
+ "task_id": "hangul.jamo.315F",
+ "alphabet": "hangul",
+ "variant": "jamo",
+ "char": "\u315f",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.91,
+ "n_actions": 18,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

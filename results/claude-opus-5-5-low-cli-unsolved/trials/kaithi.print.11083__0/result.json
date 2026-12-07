@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udc96",
+ "correct": 0,
+ "p_accept": 4.132018130472718e-06,
+ "top5": [
+  [
+   "\ud804\udc96",
+   0.9491
+  ],
+  [
+   "\ud804\udcae",
+   0.0507
+  ],
+  [
+   "\ud804\udc88",
+   0.0001
+  ],
+  [
+   "\ud804\udc83",
+   0.0
+  ],
+  [
+   "\ud804\udca6",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.998,
+  -0.023
+ ],
+ "n_strokes": 3,
+ "n_points": 16,
+ "path_len_px": 747.8,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "kaithi-v0.4.1",
+ "task_id": "kaithi.print.11083",
+ "alphabet": "kaithi",
+ "variant": "print",
+ "char": "\ud804\udc83",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.81,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 32,
+   "cache_read_input_tokens": 4385,
+   "cache_creation_input_tokens": 4133
+  },
+  "cost_usd": null,
+  "wall_s": 6.7
+ }
+}

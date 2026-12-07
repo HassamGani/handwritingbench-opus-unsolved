@@ -1,0 +1,1 @@
+[{"a": "screenshot", "t": 0.001}, {"a": "mouse_move", "t": 3.684, "xy": [515, 285]}, {"a": "mouse_down", "t": 3.687}, {"a": "mouse_move", "t": 3.689, "xy": [560, 235]}, {"a": "mouse_move", "t": 3.703, "xy": [560, 471]}, {"a": "mouse_up", "t": 3.718}, {"a": "left_click", "t": 3.965, "xy": [933, 156]}]

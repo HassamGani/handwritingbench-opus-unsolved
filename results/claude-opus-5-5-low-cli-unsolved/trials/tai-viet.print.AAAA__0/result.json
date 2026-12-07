@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\uaa94",
+ "correct": 0,
+ "p_accept": 0.016594578534752418,
+ "top5": [
+  [
+   "\uaa94",
+   0.5397
+  ],
+  [
+   "\uaa80",
+   0.3066
+  ],
+  [
+   "\uaaa7",
+   0.0695
+  ],
+  [
+   "\uaaa6",
+   0.0329
+  ],
+  [
+   "\uaaaa",
+   0.0166
+  ]
+ ],
+ "pos": [
+  1.004,
+  -0.034
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 802.2,
+ "extent_px": 185.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "tai-viet-v0.4.1",
+ "task_id": "tai-viet.print.AAAA",
+ "alphabet": "tai-viet",
+ "variant": "print",
+ "char": "\uaaaa",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.15,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 7,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

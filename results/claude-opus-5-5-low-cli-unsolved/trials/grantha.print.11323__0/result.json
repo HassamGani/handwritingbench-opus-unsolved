@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udf23",
+ "correct": 1,
+ "p_accept": 0.851370160409609,
+ "top5": [
+  [
+   "\ud804\udf23",
+   0.8514
+  ],
+  [
+   "\ud804\udf08",
+   0.0569
+  ],
+  [
+   "\ud804\udf33",
+   0.0137
+  ],
+  [
+   "\ud804\udf0f",
+   0.011
+  ],
+  [
+   "\ud804\udf2c",
+   0.011
+  ]
+ ],
+ "pos": [
+  0.995,
+  -0.039
+ ],
+ "n_strokes": 1,
+ "n_points": 21,
+ "path_len_px": 913.3,
+ "extent_px": 280.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.052,
+ "stroke_ratio": 1.0,
+ "continuity": 0.948,
+ "scorer": "grantha-v0.4.1",
+ "task_id": "grantha.print.11323",
+ "alphabet": "grantha",
+ "variant": "print",
+ "char": "\ud804\udf23",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.16,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 10,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2088
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

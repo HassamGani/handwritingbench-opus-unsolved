@@ -1,0 +1,156 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+-- oriya.print.0B05         trial 0  pred=ସ  p=0.02
+ok oriya.print.0B06         trial 0  pred=ଆ  p=0.93
+-- oriya.print.0B07         trial 0  pred=ର  p=0.18
+-- oriya.print.0B08         trial 0  pred=ଇ  p=0.08
+-- oriya.print.0B0A         trial 0  pred=ଫ  p=0.00
+-- oriya.print.0B0B         trial 0  pred=ଈ  p=0.03
+-- oriya.print.0B10         trial 0  pred=ଥ  p=0.00
+-- oriya.print.0B14         trial 0  pred=ଙ  p=0.00
+-- oriya.print.0B15         trial 0  pred=ଳ  p=0.01
+-- oriya.print.0B16         trial 0  pred=ଘ  p=0.00
+-- oriya.print.0B17         trial 0  pred=ଜ  p=0.00
+ok oriya.print.0B18         trial 0  pred=ଘ  p=0.66
+-- oriya.print.0B19         trial 0  pred=କ  p=0.05
+-- oriya.print.0B1A         trial 0  pred=ଲ  p=0.00
+-- oriya.print.0B1C         trial 0  pred=ଭ  p=0.03
+-- oriya.print.0B1D         trial 0  pred=ହ  p=0.00
+ok oriya.print.0B1E         trial 0  pred=ଞ  p=0.20
+-- oriya.print.0B1F         trial 0  pred=ପ  p=0.00
+-- oriya.print.0B21         trial 0  pred=ଥ  p=0.01
+-- oriya.print.0B23         trial 0  pred=ଭ  p=0.00
+-- oriya.print.0B24         trial 0  pred=ଚ  p=0.17
+-- oriya.print.0B26         trial 0  pred=ର  p=0.00
+-- oriya.print.0B27         trial 0  pred=ର  p=0.00
+node:events:505
+    throw er; // Unhandled 'error' event
+    ^
+
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:138:10)
+    at writeGeneric (node:internal/stream_base_commons:126:10)
+    at Socket._writeGeneric (node:net:1324:11)
+    at Socket._write (node:net:1336:8)
+    at writeOrBuffer (node:internal/streams/writable:574:12)
+    at _write (node:internal/streams/writable:503:10)
+    at Writable.write (node:internal/streams/writable:512:10)
+    at PipeTransport.send (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:36134:25)
+    at dispatcherConnection.onmessage (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:72062:59)
+    at DispatcherConnection.sendEvent (/home/user/HandWritingBench-cli/.venv/lib/python3.12/site-packages/playwright/driver/package/lib/coreBundle.js:20047:14)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v24.22.1
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+-- oriya.print.0B28         trial 0  pred=ଣ  p=0.00
+-- oriya.print.0B2C         trial 0  pred=ଠ  p=0.01
+-- oriya.print.0B2D         trial 0  pred=ଘ  p=0.04
+-- oriya.print.0B2E         trial 0  pred=ଯ  p=0.00
+ok oriya.print.0B32         trial 0  pred=ଲ  p=0.86
+-- oriya.print.0B33         trial 0  pred=ଛ  p=0.00
+-- oriya.print.0B36         trial 0  pred=ଘ  p=0.00
+-- tai-le.print.195A        trial 0  pred=ᥔ  p=0.00
+ok tai-le.print.195B        trial 0  pred=ᥛ  p=0.89
+-- tai-le.print.195C        trial 0  pred=ᥕ  p=0.00
+-- tai-le.print.195E        trial 0  pred=ᥭ  p=0.00
+-- tai-le.print.195F        trial 0  pred=ᥧ  p=0.02
+ok tai-le.print.1961        trial 0  pred=ᥡ  p=1.00
+-- tai-le.print.1964        trial 0  pred=ᥨ  p=0.00
+-- tai-le.print.1965        trial 0  pred=ᥒ  p=0.00
+-- tai-le.print.1966        trial 0  pred=ᥥ  p=0.00
+-- tai-le.print.1967        trial 0  pred=ᥩ  p=0.00
+-- tai-le.print.196A        trial 0  pred=ᥡ  p=0.00
+-- tai-le.print.196B        trial 0  pred=ᥑ  p=0.00
+-- tai-le.print.196C        trial 0  pred=ᥨ  p=0.00
+-- tai-le.print.196D        trial 0  pred=ᥩ  p=0.05
+-- tai-tham.print.1A20      trial 0  pred=ᩁ  p=0.22
+-- tai-tham.print.1A21      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A22      trial 0  pred=ᩅ  p=0.00
+ok tai-tham.print.1A23      trial 0  pred=ᨣ  p=0.55
+-- tai-tham.print.1A24      trial 0  pred=ᩅ  p=0.00
+-- tai-tham.print.1A26      trial 0  pred=ᩁ  p=0.00
+-- tai-tham.print.1A27      trial 0  pred=ᩅ  p=0.00
+-- tai-tham.print.1A28      trial 0  pred=ᨯ  p=0.00
+-- tai-tham.print.1A29      trial 0  pred=ᨣ  p=0.00
+-- tai-tham.print.1A2A      trial 0  pred=ᩁ  p=0.00
+-- tai-tham.print.1A2B      trial 0  pred=ᩁ  p=0.00
+-- tai-tham.print.1A2D      trial 0  pred=ᩅ  p=0.00
+-- tai-tham.print.1A2F      trial 0  pred=ᩅ  p=0.00
+-- tai-tham.print.1A30      trial 0  pred=ᩉ  p=0.00
+ok tai-tham.print.1A31      trial 0  pred=ᨱ  p=1.00
+-- tai-tham.print.1A32      trial 0  pred=ᩃ  p=0.00
+-- tai-tham.print.1A35      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A36      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A38      trial 0  pred=ᨰ  p=0.00
+-- tai-tham.print.1A39      trial 0  pred=ᩔ  p=0.00
+-- tai-tham.print.1A3A      trial 0  pred=ᨴ  p=0.00
+-- tai-tham.print.1A3B      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A3C      trial 0  pred=ᨴ  p=0.00
+-- tai-tham.print.1A3D      trial 0  pred=ᨿ  p=0.00
+-- tai-tham.print.1A3E      trial 0  pred=ᨱ  p=0.00
+-- tai-tham.print.1A40      trial 0  pred=ᩓ  p=0.00
+-- tai-tham.print.1A41      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A42      trial 0  pred=ᨮ  p=0.00
+-- tai-tham.print.1A43      trial 0  pred=ᨲ  p=0.00
+-- tai-tham.print.1A44      trial 0  pred=ᩊ  p=0.19
+-- tai-tham.print.1A47      trial 0  pred=ᨱ  p=0.00
+-- tai-tham.print.1A48      trial 0  pred=ᨵ  p=0.00
+-- tai-tham.print.1A49      trial 0  pred=ᨾ  p=0.00
+ok tai-tham.print.1A4A      trial 0  pred=ᩊ  p=0.85
+-- tai-tham.print.1A4B      trial 0  pred=ᨱ  p=0.00
+-- tai-tham.print.1A4C      trial 0  pred=ᨮ  p=0.01
+-- tai-tham.print.1A4D      trial 0  pred=ᨴ  p=0.00
+-- tai-tham.print.1A4E      trial 0  pred=ᨬ  p=0.00
+-- tai-tham.print.1A4F      trial 0  pred=ᨷ  p=0.00
+-- tai-tham.print.1A50      trial 0  pred=ᨧ  p=0.00
+-- tai-tham.print.1A52      trial 0  pred=ᨿ  p=0.00
+-- tai-tham.print.1A53      trial 0  pred=ᩃ  p=0.00
+-- tai-tham.print.1A54      trial 0  pred=ᨱ  p=0.00
+-- old-permic.print.10350   trial 0  pred=𐍮  p=0.22
+ok old-permic.print.10351   trial 0  pred=𐍑  p=0.50
+ok old-permic.print.10352   trial 0  pred=𐍒  p=1.00
+-- old-permic.print.10354   trial 0  pred=𐍵  p=0.00
+-- old-permic.print.10356   trial 0  pred=𐍤  p=0.00
+-- old-permic.print.1035C   trial 0  pred=𐍕  p=0.00
+ok old-permic.print.1035E   trial 0  pred=𐍞  p=0.83
+-- old-permic.print.1035F   trial 0  pred=𐍗  p=0.00
+-- old-permic.print.10363   trial 0  pred=𐍥  p=0.03
+-- old-permic.print.10365   trial 0  pred=𐍮  p=0.00
+ok old-permic.print.10367   trial 0  pred=𐍧  p=0.96
+-- old-permic.print.1036D   trial 0  pred=𐍰  p=0.04
+-- old-permic.print.1036F   trial 0  pred=𐍰  p=0.00
+ok old-permic.print.10371   trial 0  pred=𐍱  p=1.00
+-- old-permic.print.10372   trial 0  pred=𐍠  p=0.00
+-- old-permic.print.10373   trial 0  pred=𐍖  p=0.00
+-- old-permic.print.10374   trial 0  pred=𐍮  p=0.00
+-- manichaean.print.10AC1   trial 0  pred=𐫔  p=0.02
+-- manichaean.print.10AC2   trial 0  pred=𐫏  p=0.00
+-- manichaean.print.10AC3   trial 0  pred=𐫉  p=0.00
+-- manichaean.print.10AC4   trial 0  pred=𐫝  p=0.00
+-- manichaean.print.10AC5   trial 0  pred=𐫙  p=0.05
+-- manichaean.print.10ACA   trial 0  pred=𐫠  p=0.00
+-- manichaean.print.10ACB   trial 0  pred=𐫙  p=0.00
+-- manichaean.print.10ACE   trial 0  pred=𐫤  p=0.02
+-- manichaean.print.10AD1   trial 0  pred=𐫓  p=0.00
+ok manichaean.print.10AD2   trial 0  pred=𐫒  p=0.30
+-- manichaean.print.10AD4   trial 0  pred=𐫂  p=0.00
+-- manichaean.print.10AD5   trial 0  pred=𐫛  p=0.07
+ok manichaean.print.10AD6   trial 0  pred=𐫖  p=0.90
+-- manichaean.print.10AD9   trial 0  pred=𐫁  p=0.00
+-- manichaean.print.10ADA   trial 0  pred=𐫙  p=0.00
+-- manichaean.print.10ADD   trial 0  pred=𐫖  p=0.00
+-- manichaean.print.10ADE   trial 0  pred=𐫖  p=0.00
+-- manichaean.print.10ADF   trial 0  pred=𐫜  p=0.03
+-- manichaean.print.10AE0   trial 0  pred=𐫜  p=0.00
+-- manichaean.print.10AE1   trial 0  pred=𐫎  p=0.06
+-- manichaean.print.10AE3   trial 0  pred=𐫏  p=0.00
+-- manichaean.print.10AE4   trial 0  pred=𐫎  p=0.04
+
+accuracy 0.127 ± 0.030  p_accept 0.113  invalid 0.00  -> runs/claude-opus-5-5-low-cli-unsolved/w07
+continuity 0.850  stroke ratio 0.874  retraced 0.024  (16 correct letters, not graded)

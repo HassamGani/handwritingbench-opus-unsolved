@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\udc21",
+ "correct": 0,
+ "p_accept": 0.0015265462564154877,
+ "top5": [
+  [
+   "\ud804\udc21",
+   0.4548
+  ],
+  [
+   "\ud804\udc11",
+   0.3652
+  ],
+  [
+   "\ud804\udc35",
+   0.0921
+  ],
+  [
+   "\ud804\udc14",
+   0.0114
+  ],
+  [
+   "\ud804\udc12",
+   0.0093
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 7,
+ "path_len_px": 348.7,
+ "extent_px": 237.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "brahmi-v0.4.1",
+ "task_id": "brahmi.print.1100B",
+ "alphabet": "brahmi",
+ "variant": "print",
+ "char": "\ud804\udc0b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.13,
+ "n_actions": 11,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.1
+ }
+}

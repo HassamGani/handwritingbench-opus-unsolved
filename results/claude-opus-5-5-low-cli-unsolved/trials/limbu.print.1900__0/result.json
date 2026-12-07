@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u190b",
+ "correct": 0,
+ "p_accept": 0.0016469435378374296,
+ "top5": [
+  [
+   "\u190b",
+   0.8993
+  ],
+  [
+   "\u190d",
+   0.0581
+  ],
+  [
+   "\u1905",
+   0.008
+  ],
+  [
+   "\u190c",
+   0.0063
+  ],
+  [
+   "\u191a",
+   0.0038
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 15,
+ "path_len_px": 705.3,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "limbu-v0.4.1",
+ "task_id": "limbu.print.1900",
+ "alphabet": "limbu",
+ "variant": "print",
+ "char": "\u1900",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.1,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2104
+  },
+  "cost_usd": null,
+  "wall_s": 6.0
+ }
+}

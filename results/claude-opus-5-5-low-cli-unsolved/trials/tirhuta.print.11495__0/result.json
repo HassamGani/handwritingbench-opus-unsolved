@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\udc9b",
+ "correct": 0,
+ "p_accept": 0.00015731415481822454,
+ "top5": [
+  [
+   "\ud805\udc9b",
+   0.7724
+  ],
+  [
+   "\ud805\udca8",
+   0.1157
+  ],
+  [
+   "\ud805\udc96",
+   0.0936
+  ],
+  [
+   "\ud805\udc87",
+   0.007
+  ],
+  [
+   "\ud805\udc93",
+   0.006
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 22,
+ "path_len_px": 1405.9,
+ "extent_px": 360.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "tirhuta-v0.4.1",
+ "task_id": "tirhuta.print.11495",
+ "alphabet": "tirhuta",
+ "variant": "print",
+ "char": "\ud805\udc95",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.99,
+ "n_actions": 30,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 6.9
+ }
+}

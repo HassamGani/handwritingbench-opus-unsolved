@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u09b0",
+ "correct": 0,
+ "p_accept": 0.00031441735026645424,
+ "top5": [
+  [
+   "\u09b0",
+   0.7759
+  ],
+  [
+   "\u099b",
+   0.0841
+  ],
+  [
+   "\u09b9",
+   0.0422
+  ],
+  [
+   "\u0998",
+   0.0333
+  ],
+  [
+   "\u09ae",
+   0.0188
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.388
+ ],
+ "n_strokes": 4,
+ "n_points": 19,
+ "path_len_px": 1268.3,
+ "extent_px": 340.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "bengali-v0.4.1",
+ "task_id": "bengali.print.098B",
+ "alphabet": "bengali",
+ "variant": "print",
+ "char": "\u098b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 8.66,
+ "n_actions": 30,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 2,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 4,
+   "output_tokens": 32,
+   "cache_read_input_tokens": 4389,
+   "cache_creation_input_tokens": 4292
+  },
+  "cost_usd": null,
+  "wall_s": 8.5
+ }
+}

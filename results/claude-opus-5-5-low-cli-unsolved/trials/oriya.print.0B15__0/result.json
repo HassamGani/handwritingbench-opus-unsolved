@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0b33",
+ "correct": 0,
+ "p_accept": 0.012447718273817078,
+ "top5": [
+  [
+   "\u0b33",
+   0.2017
+  ],
+  [
+   "\u0b1b",
+   0.1672
+  ],
+  [
+   "\u0b24",
+   0.0947
+  ],
+  [
+   "\u0b1e",
+   0.0819
+  ],
+  [
+   "\u0b1a",
+   0.0648
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 22,
+ "path_len_px": 989.8,
+ "extent_px": 235.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.097,
+ "stroke_ratio": 1.0,
+ "continuity": 0.903,
+ "scorer": "oriya-v0.4.1",
+ "task_id": "oriya.print.0B15",
+ "alphabet": "oriya",
+ "variant": "print",
+ "char": "\u0b15",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.74,
+ "n_actions": 28,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 3,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 6.6
+ }
+}

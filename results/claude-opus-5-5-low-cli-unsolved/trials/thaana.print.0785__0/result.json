@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u078c",
+ "correct": 0,
+ "p_accept": 3.368338183852453e-10,
+ "top5": [
+  [
+   "\u078c",
+   0.9687
+  ],
+  [
+   "\u078a",
+   0.0146
+  ],
+  [
+   "\u0796",
+   0.0028
+  ],
+  [
+   "\u078b",
+   0.0028
+  ],
+  [
+   "\u0795",
+   0.0026
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.45
+ ],
+ "n_strokes": 1,
+ "n_points": 13,
+ "path_len_px": 544.4,
+ "extent_px": 335.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "thaana-v0.4.1",
+ "task_id": "thaana.print.0785",
+ "alphabet": "thaana",
+ "variant": "print",
+ "char": "\u0785",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.44,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2103
+  },
+  "cost_usd": null,
+  "wall_s": 6.9
+ }
+}

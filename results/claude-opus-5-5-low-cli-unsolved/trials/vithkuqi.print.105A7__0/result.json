@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud801\uddad",
+ "correct": 0,
+ "p_accept": 2.337997156531973e-06,
+ "top5": [
+  [
+   "\ud801\uddad",
+   0.7036
+  ],
+  [
+   "\ud801\uddb9",
+   0.064
+  ],
+  [
+   "\ud801\udd86",
+   0.0575
+  ],
+  [
+   "\ud801\udda4",
+   0.0524
+  ],
+  [
+   "\ud801\udd71",
+   0.0222
+  ]
+ ],
+ "pos": [
+  0.775,
+  -0.325
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 540.1,
+ "extent_px": 254.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "vithkuqi-v0.4.1",
+ "task_id": "vithkuqi.print.105A7",
+ "alphabet": "vithkuqi",
+ "variant": "print",
+ "char": "\ud801\udda7",
+ "case": "lower",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.66,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 5.6
+ }
+}

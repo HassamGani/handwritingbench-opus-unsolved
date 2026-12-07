@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udca8",
+ "correct": 0,
+ "p_accept": 1.4264553387377222e-05,
+ "top5": [
+  [
+   "\ud803\udca8",
+   0.555
+  ],
+  [
+   "\ud803\udce8",
+   0.4369
+  ],
+  [
+   "\ud803\udc88",
+   0.0017
+  ],
+  [
+   "\ud803\udcc8",
+   0.0014
+  ],
+  [
+   "\ud803\udcab",
+   0.0006
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 6,
+ "path_len_px": 651.8,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 4,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "old-hungarian-v0.4.1",
+ "task_id": "old-hungarian.print.10CAC",
+ "alphabet": "old-hungarian",
+ "variant": "print",
+ "char": "\ud803\udcac",
+ "case": "upper",
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.97,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2113
+  },
+  "cost_usd": null,
+  "wall_s": 4.8
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udf62",
+ "correct": 0,
+ "p_accept": 2.459284104322084e-13,
+ "top5": [
+  [
+   "\ud802\udf62",
+   1.0
+  ],
+  [
+   "\ud802\udf6d",
+   0.0
+  ],
+  [
+   "\ud802\udf64",
+   0.0
+  ],
+  [
+   "\ud802\udf65",
+   0.0
+  ],
+  [
+   "\ud802\udf60",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.988,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 11,
+ "path_len_px": 438.0,
+ "extent_px": 230.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "inscriptional-pahlavi-v0.4.1",
+ "task_id": "inscriptional-pahlavi.print.10B72",
+ "alphabet": "inscriptional-pahlavi",
+ "variant": "print",
+ "char": "\ud802\udf72",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.39,
+ "n_actions": 17,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2103
+  },
+  "cost_usd": null,
+  "wall_s": 5.3
+ }
+}

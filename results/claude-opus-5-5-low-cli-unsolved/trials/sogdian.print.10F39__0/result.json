@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud803\udf37",
+ "correct": 0,
+ "p_accept": 5.527715788354266e-11,
+ "top5": [
+  [
+   "\ud803\udf37",
+   0.9912
+  ],
+  [
+   "\ud803\udf31",
+   0.0087
+  ],
+  [
+   "\ud803\udf32",
+   0.0001
+  ],
+  [
+   "\ud803\udf35",
+   0.0
+  ],
+  [
+   "\ud803\udf30",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.953,
+  -0.025
+ ],
+ "n_strokes": 1,
+ "n_points": 8,
+ "path_len_px": 293.7,
+ "extent_px": 183.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "sogdian-v0.4.1",
+ "task_id": "sogdian.print.10F39",
+ "alphabet": "sogdian",
+ "variant": "print",
+ "char": "\ud803\udf39",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.32,
+ "n_actions": 12,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2101
+  },
+  "cost_usd": null,
+  "wall_s": 4.3
+ }
+}

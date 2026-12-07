@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1b89",
+ "correct": 0,
+ "p_accept": 0.002255392219969617,
+ "top5": [
+  [
+   "\u1b89",
+   0.1899
+  ],
+  [
+   "\u1b9e",
+   0.1506
+  ],
+  [
+   "\u1b8b",
+   0.1325
+  ],
+  [
+   "\u1b9c",
+   0.0959
+  ],
+  [
+   "\u1b92",
+   0.0695
+  ]
+ ],
+ "pos": [
+  1.238,
+  -0.013
+ ],
+ "n_strokes": 2,
+ "n_points": 15,
+ "path_len_px": 1397.0,
+ "extent_px": 320.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.288,
+ "stroke_ratio": 1.0,
+ "continuity": 0.712,
+ "scorer": "sundanese-v0.4.1",
+ "task_id": "sundanese.print.1B90",
+ "alphabet": "sundanese",
+ "variant": "print",
+ "char": "\u1b90",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.78,
+ "n_actions": 21,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2091
+  },
+  "cost_usd": null,
+  "wall_s": 6.6
+ }
+}

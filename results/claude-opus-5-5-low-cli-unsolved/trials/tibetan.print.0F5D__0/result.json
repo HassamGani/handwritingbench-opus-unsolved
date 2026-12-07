@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0f56",
+ "correct": 0,
+ "p_accept": 0.0006781176225650799,
+ "top5": [
+  [
+   "\u0f56",
+   0.7034
+  ],
+  [
+   "\u0f42",
+   0.0583
+  ],
+  [
+   "\u0f49",
+   0.0519
+  ],
+  [
+   "\u0f51",
+   0.0435
+  ],
+  [
+   "\u0f67",
+   0.0379
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.388
+ ],
+ "n_strokes": 4,
+ "n_points": 14,
+ "path_len_px": 1194.9,
+ "extent_px": 360.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.75,
+ "continuity": 0.75,
+ "scorer": "tibetan-v0.4.1",
+ "task_id": "tibetan.print.0F5D",
+ "alphabet": "tibetan",
+ "variant": "print",
+ "char": "\u0f5d",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.29,
+ "n_actions": 24,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 5,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2097
+  },
+  "cost_usd": null,
+  "wall_s": 7.2
+ }
+}

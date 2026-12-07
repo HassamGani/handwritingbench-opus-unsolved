@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud804\ude25",
+ "correct": 1,
+ "p_accept": 0.8967954945781554,
+ "top5": [
+  [
+   "\ud804\ude25",
+   0.8968
+  ],
+  [
+   "\ud804\ude0b",
+   0.0803
+  ],
+  [
+   "\ud804\ude1b",
+   0.0089
+  ],
+  [
+   "\ud804\ude0a",
+   0.0043
+  ],
+  [
+   "\ud804\ude15",
+   0.004
+  ]
+ ],
+ "pos": [
+  1.023,
+  -0.018
+ ],
+ "n_strokes": 3,
+ "n_points": 17,
+ "path_len_px": 1057.2,
+ "extent_px": 260.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "khojki-v0.4.1",
+ "task_id": "khojki.print.11225",
+ "alphabet": "khojki",
+ "variant": "print",
+ "char": "\ud804\ude25",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.67,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2092
+  },
+  "cost_usd": null,
+  "wall_s": 5.6
+ }
+}

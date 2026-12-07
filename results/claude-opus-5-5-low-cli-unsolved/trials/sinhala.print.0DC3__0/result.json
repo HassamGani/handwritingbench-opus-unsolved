@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0da0",
+ "correct": 0,
+ "p_accept": 3.0726452090242294e-05,
+ "top5": [
+  [
+   "\u0da0",
+   0.8987
+  ],
+  [
+   "\u0d91",
+   0.0238
+  ],
+  [
+   "\u0db8",
+   0.0145
+  ],
+  [
+   "\u0db4",
+   0.0104
+  ],
+  [
+   "\u0da3",
+   0.0096
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 1,
+ "n_points": 27,
+ "path_len_px": 1206.5,
+ "extent_px": 345.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "sinhala-v0.4.1",
+ "task_id": "sinhala.print.0DC3",
+ "alphabet": "sinhala",
+ "variant": "print",
+ "char": "\u0dc3",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.68,
+ "n_actions": 31,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2099
+  },
+  "cost_usd": null,
+  "wall_s": 6.6
+ }
+}

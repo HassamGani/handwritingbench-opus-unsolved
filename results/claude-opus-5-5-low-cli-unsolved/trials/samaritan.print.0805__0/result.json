@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0800",
+ "correct": 0,
+ "p_accept": 7.475749502584894e-08,
+ "top5": [
+  [
+   "\u0800",
+   1.0
+  ],
+  [
+   "\u080a",
+   0.0
+  ],
+  [
+   "\u0805",
+   0.0
+  ],
+  [
+   "\u080c",
+   0.0
+  ],
+  [
+   "\u0802",
+   0.0
+  ]
+ ],
+ "pos": [
+  0.904,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 14,
+ "path_len_px": 691.4,
+ "extent_px": 212.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.667,
+ "continuity": 0.667,
+ "scorer": "samaritan-v0.4.1",
+ "task_id": "samaritan.print.0805",
+ "alphabet": "samaritan",
+ "variant": "print",
+ "char": "\u0805",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 6.97,
+ "n_actions": 22,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2090
+  },
+  "cost_usd": null,
+  "wall_s": 6.9
+ }
+}

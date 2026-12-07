@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u1b2c",
+ "correct": 0,
+ "p_accept": 0.0025013822954687314,
+ "top5": [
+  [
+   "\u1b2c",
+   0.8257
+  ],
+  [
+   "\u1b2e",
+   0.0907
+  ],
+  [
+   "\u1b33",
+   0.0134
+  ],
+  [
+   "\u1b30",
+   0.0069
+  ],
+  [
+   "\u1b22",
+   0.0062
+  ]
+ ],
+ "pos": [
+  1.01,
+  -0.027
+ ],
+ "n_strokes": 1,
+ "n_points": 21,
+ "path_len_px": 998.8,
+ "extent_px": 250.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "balinese-v0.4.1",
+ "task_id": "balinese.print.1B15",
+ "alphabet": "balinese",
+ "variant": "print",
+ "char": "\u1b15",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.48,
+ "n_actions": 25,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2095
+  },
+  "cost_usd": null,
+  "wall_s": 4.4
+ }
+}

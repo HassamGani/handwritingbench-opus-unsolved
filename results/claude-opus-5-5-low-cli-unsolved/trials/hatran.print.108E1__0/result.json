@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud802\udce1",
+ "correct": 1,
+ "p_accept": 0.7894441660006507,
+ "top5": [
+  [
+   "\ud802\udce1",
+   0.7894
+  ],
+  [
+   "\ud802\udce3",
+   0.1089
+  ],
+  [
+   "\ud802\udce2",
+   0.0571
+  ],
+  [
+   "\ud802\udcf2",
+   0.0177
+  ],
+  [
+   "\ud802\udce0",
+   0.0124
+  ]
+ ],
+ "pos": [
+  0.996,
+  -0.017
+ ],
+ "n_strokes": 1,
+ "n_points": 10,
+ "path_len_px": 481.3,
+ "extent_px": 233.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "hatran-v0.4.1",
+ "task_id": "hatran.print.108E1",
+ "alphabet": "hatran",
+ "variant": "print",
+ "char": "\ud802\udce1",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 5.22,
+ "n_actions": 14,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 2,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 5.1
+ }
+}

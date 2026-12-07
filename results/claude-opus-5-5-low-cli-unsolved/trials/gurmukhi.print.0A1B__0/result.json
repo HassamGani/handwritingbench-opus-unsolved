@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u0a1d",
+ "correct": 0,
+ "p_accept": 0.00045755202459343207,
+ "top5": [
+  [
+   "\u0a1d",
+   0.7776
+  ],
+  [
+   "\u0a19",
+   0.2064
+  ],
+  [
+   "\u0a21",
+   0.0036
+  ],
+  [
+   "\u0a2c",
+   0.0035
+  ],
+  [
+   "\u0a1f",
+   0.002
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 3,
+ "n_points": 19,
+ "path_len_px": 1570.2,
+ "extent_px": 420.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "gurmukhi-v0.4.1",
+ "task_id": "gurmukhi.print.0A1B",
+ "alphabet": "gurmukhi",
+ "variant": "print",
+ "char": "\u0a1b",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 7.34,
+ "n_actions": 27,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 4,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 5,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 7.2
+ }
+}

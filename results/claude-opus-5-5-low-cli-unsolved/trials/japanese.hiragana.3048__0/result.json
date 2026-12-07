@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u3048",
+ "correct": 1,
+ "p_accept": 0.9988592103333892,
+ "top5": [
+  [
+   "\u3048",
+   0.9989
+  ],
+  [
+   "\u305d",
+   0.0001
+  ],
+  [
+   "\u30ab",
+   0.0001
+  ],
+  [
+   "\u30e9",
+   0.0001
+  ],
+  [
+   "\u30cd",
+   0.0
+  ]
+ ],
+ "pos": [
+  1.008,
+  -0.004
+ ],
+ "n_strokes": 2,
+ "n_points": 17,
+ "path_len_px": 734.9,
+ "extent_px": 233.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 3,
+ "retrace_frac": 0.109,
+ "stroke_ratio": 1.0,
+ "continuity": 0.891,
+ "scorer": "japanese-v0.4.1",
+ "task_id": "japanese.hiragana.3048",
+ "alphabet": "japanese",
+ "variant": "hiragana",
+ "char": "\u3048",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.74,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 2,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2093
+  },
+  "cost_usd": null,
+  "wall_s": 4.6
+ }
+}

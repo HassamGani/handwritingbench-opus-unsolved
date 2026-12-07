@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\ud805\udf00",
+ "correct": 0,
+ "p_accept": 6.846558805335225e-07,
+ "top5": [
+  [
+   "\ud805\udf00",
+   0.9908
+  ],
+  [
+   "\ud805\udf03",
+   0.0057
+  ],
+  [
+   "\ud805\udf15",
+   0.0034
+  ],
+  [
+   "\ud805\udf08",
+   0.0001
+  ],
+  [
+   "\ud805\udf01",
+   0.0001
+  ]
+ ],
+ "pos": [
+  1.021,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 17,
+ "path_len_px": 753.3,
+ "extent_px": 240.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 1,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 0.5,
+ "continuity": 0.5,
+ "scorer": "ahom-v0.4.1",
+ "task_id": "ahom.print.11711",
+ "alphabet": "ahom",
+ "variant": "print",
+ "char": "\ud805\udf11",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 4.76,
+ "n_actions": 23,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 8,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2102
+  },
+  "cost_usd": null,
+  "wall_s": 4.7
+ }
+}

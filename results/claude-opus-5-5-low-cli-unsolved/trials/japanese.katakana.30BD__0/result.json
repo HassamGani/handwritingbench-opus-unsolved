@@ -1,0 +1,67 @@
+{
+ "valid": true,
+ "invalid_reason": null,
+ "pred": "\u30bd",
+ "correct": 1,
+ "p_accept": 0.9980609441411115,
+ "top5": [
+  [
+   "\u30bd",
+   0.9981
+  ],
+  [
+   "\u30f3",
+   0.0006
+  ],
+  [
+   "\u30c4",
+   0.0001
+  ],
+  [
+   "\u30ea",
+   0.0001
+  ],
+  [
+   "\u308a",
+   0.0001
+  ]
+ ],
+ "pos": [
+  0.967,
+  -0.021
+ ],
+ "n_strokes": 2,
+ "n_points": 10,
+ "path_len_px": 372.5,
+ "extent_px": 227.0,
+ "n_clears": 0,
+ "clicked_done": true,
+ "min_strokes": 2,
+ "retrace_frac": 0.0,
+ "stroke_ratio": 1.0,
+ "continuity": 1.0,
+ "scorer": "japanese-v0.4.1",
+ "task_id": "japanese.katakana.30BD",
+ "alphabet": "japanese",
+ "variant": "katakana",
+ "char": "\u30bd",
+ "case": null,
+ "trial": 0,
+ "condition": "standard",
+ "wall_s": 3.63,
+ "n_actions": 16,
+ "error": null,
+ "agent_info": {
+  "stop": "done_clicked",
+  "turns": 1,
+  "actions": 3,
+  "usage": {
+   "input_tokens": 2,
+   "output_tokens": 6,
+   "cache_read_input_tokens": 1146,
+   "cache_creation_input_tokens": 2096
+  },
+  "cost_usd": null,
+  "wall_s": 3.6
+ }
+}
